@@ -1942,9 +1942,9 @@ SITO = {
 
 "250 real beaches, illustrated": {
  "it": "250 spiagge vere, illustrate",
- "es": "250 playas ilustradas",
+ "es": "250 playas reales, ilustradas",
  "fr": "250 vraies plages, illustrées",
- "de": "250 echte Orte, illustriert",
+ "de": "250 echte Strände, illustriert",
  "pt-BR": "250 praias reais, ilustradas",
  "ja": "実在の浜、250か所をイラストで"},
 
