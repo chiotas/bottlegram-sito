@@ -545,13 +545,13 @@ SITO = {
  "de": "an einem wirklichen Strand ab.",
  "pt-BR": "numa praia de verdade.",
  "ja": "本物の浜辺。"},
-"Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Real stretches of coast at their real coordinates, and yours is chosen by lot. From that first morning on, it is home. The light on it is the light of your own hour: open it at midnight and your beach is dark, with the stars out over the water. Every beach is drawn by hand, and the app lays that light over it, live.": {
- "it": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Tratti di costa veri alle loro coordinate vere, e la tua te la dà la sorte. Da quella prima mattina è casa. La luce che ci sta sopra è quella della tua ora: aprila a mezzanotte e la tua spiaggia è buia, con le stelle sull'acqua. Ogni spiaggia è disegnata a mano, e quella luce l'app gliela stende sopra, dal vivo.",
- "es": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Tramos de costa reales en sus coordenadas reales, y la tuya te toca en suerte. Desde esa primera mañana es tu casa. La luz que la baña es la de tu propia hora: ábrela a medianoche y tu playa está a oscuras, con las estrellas sobre el agua. Cada playa está dibujada a mano, y la app le pone esa luz encima, en directo.",
- "fr": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. De vraies portions de côte à leurs vraies coordonnées, et la tienne t'échoit au hasard. Dès ce premier matin, c'est chez toi. La lumière qui la baigne est celle de ta propre heure : ouvre à minuit et ta plage est sombre, les étoiles au-dessus de l'eau. Chaque plage est dessinée à la main, et l'application y pose cette lumière, en direct.",
- "de": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Echte Küstenstücke an ihren echten Koordinaten, und deines fällt dir durch Los zu. Von jenem ersten Morgen an ist es dein Zuhause. Das Licht darauf ist das deiner eigenen Stunde: öffne sie um Mitternacht, und dein Strand ist dunkel, die Sterne über dem Wasser. Jeder Strand ist von Hand gezeichnet, und die App legt dieses Licht live darüber.",
- "pt-BR": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Trechos de costa reais nas coordenadas reais, e a sua vem por sorteio. Desde aquela primeira manhã, é casa. A luz sobre ela é a da sua própria hora: abra à meia-noite e a sua praia está escura, com as estrelas sobre a água. Cada praia é desenhada à mão, e o app coloca essa luz sobre ela, ao vivo.",
- "ja": "カーラ・ゴロリッツェ。レイニスフィヤラ。アンス・スルス・ダルジャン。実在する海岸を、実在する座標のままに。そして自分の浜は、くじで決まる。最初の朝から、そこが家になる。射す光はあなたのいまの時刻の光だ。真夜中に開けば浜は暗く、水の上に星が出ている。浜はどれも手描きで、その光をアプリがいま、その上に重ねている。"},
+"Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Real stretches of coast at their real coordinates, and yours is chosen by lot. From that first morning on, it is home. The light on it is the light of your own hour: open it at midnight and your beach is dark, with the stars out over the water. Every beach is illustrated, and the app lays that light over it, live.": {
+ "it": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Tratti di costa veri alle loro coordinate vere, e la tua te la dà la sorte. Da quella prima mattina è casa. La luce che ci sta sopra è quella della tua ora: aprila a mezzanotte e la tua spiaggia è buia, con le stelle sull'acqua. Ogni spiaggia è illustrata, e quella luce l'app gliela stende sopra, dal vivo.",
+ "es": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Tramos de costa reales en sus coordenadas reales, y la tuya te toca en suerte. Desde esa primera mañana es tu casa. La luz que la baña es la de tu propia hora: ábrela a medianoche y tu playa está a oscuras, con las estrellas sobre el agua. Cada playa está ilustrada, y la app le pone esa luz encima, en directo.",
+ "fr": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. De vraies portions de côte à leurs vraies coordonnées, et la tienne t'échoit au hasard. Dès ce premier matin, c'est chez toi. La lumière qui la baigne est celle de ta propre heure : ouvre à minuit et ta plage est sombre, les étoiles au-dessus de l'eau. Chaque plage est illustrée, et l'application y pose cette lumière, en direct.",
+ "de": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Echte Küstenstücke an ihren echten Koordinaten, und deines fällt dir durch Los zu. Von jenem ersten Morgen an ist es dein Zuhause. Das Licht darauf ist das deiner eigenen Stunde: öffne sie um Mitternacht, und dein Strand ist dunkel, die Sterne über dem Wasser. Jeder Strand ist illustriert, und die App legt dieses Licht live darüber.",
+ "pt-BR": "Cala Goloritzé. Reynisfjara. Anse Source d'Argent. Trechos de costa reais nas coordenadas reais, e a sua vem por sorteio. Desde aquela primeira manhã, é casa. A luz sobre ela é a da sua própria hora: abra à meia-noite e a sua praia está escura, com as estrelas sobre a água. Cada praia é ilustrada, e o app coloca essa luz sobre ela, ao vivo.",
+ "ja": "カーラ・ゴロリッツェ。レイニスフィヤラ。アンス・スルス・ダルジャン。実在する海岸を、実在する座標のままに。そして自分の浜は、くじで決まる。最初の朝から、そこが家になる。射す光はあなたのいまの時刻の光だ。真夜中に開けば浜は暗く、水の上に星が出ている。浜はどれもイラストで描かれていて、その光をアプリがいま、その上に重ねている。"},
 
 
 "The crossing": {
@@ -638,21 +638,21 @@ SITO = {
  "pt-BR": "Kit de imprensa",
  "ja": "プレスキット"},
 
-"The beach at Unstad, in the Lofoten, at night, drawn by hand: a full moon and the aurora high over a dark arctic sea, a rocky peak on the horizon to the right, and to the left two rocks in the water and a bottle with a letter inside on the sand.": {
- "it": "La spiaggia di Unstad, alle Lofoten, di notte, disegnata a mano: la luna piena e l'aurora alte su un mare artico scuro, un picco di roccia all'orizzonte sulla destra e, sulla sinistra, due scogli nell'acqua e una bottiglia con una lettera dentro sulla sabbia.",
- "es": "La playa de Unstad, en las Lofoten, de noche, dibujada a mano: la luna llena y la aurora en lo alto, sobre un mar ártico oscuro, un pico de roca en el horizonte a la derecha y, a la izquierda, dos rocas en el agua y una botella con una carta dentro sobre la arena.",
- "fr": "La plage d'Unstad, aux Lofoten, la nuit, dessinée à la main : la pleine lune et l'aurore haut au-dessus d'une mer arctique sombre, un pic rocheux à l'horizon sur la droite et, sur la gauche, deux rochers dans l'eau et une bouteille avec une lettre dedans sur le sable.",
- "de": "Der Strand von Unstad auf den Lofoten bei Nacht, von Hand gezeichnet: der Vollmond und das Polarlicht hoch über einem dunklen arktischen Meer, rechts ein Felsgipfel am Horizont, links zwei Felsen im Wasser und eine Flasche mit einem Brief darin im Sand.",
- "pt-BR": "A praia de Unstad, nas Lofoten, à noite, desenhada à mão: a lua cheia e a aurora no alto, sobre um mar ártico escuro, um pico de rocha no horizonte à direita e, à esquerda, duas pedras na água e uma garrafa com uma carta dentro na areia.",
- "ja": "手描きの、夜のウンスタッド（ロフォーテン）の浜。暗い北極の海の上の高い空に満月とオーロラ、右手の水平線に岩の峰、左手には水の中の岩がふたつと、砂の上の手紙の入った瓶。"},
+"The beach at Unstad, in the Lofoten, at night, illustrated: a full moon and the aurora high over a dark arctic sea, a rocky peak on the horizon to the right, and to the left two rocks in the water and a bottle with a letter inside on the sand.": {
+ "it": "La spiaggia di Unstad, alle Lofoten, di notte, illustrata: la luna piena e l'aurora alte su un mare artico scuro, un picco di roccia all'orizzonte sulla destra e, sulla sinistra, due scogli nell'acqua e una bottiglia con una lettera dentro sulla sabbia.",
+ "es": "La playa de Unstad, en las Lofoten, de noche, ilustrada: la luna llena y la aurora en lo alto, sobre un mar ártico oscuro, un pico de roca en el horizonte a la derecha y, a la izquierda, dos rocas en el agua y una botella con una carta dentro sobre la arena.",
+ "fr": "La plage d'Unstad, aux Lofoten, la nuit, illustrée : la pleine lune et l'aurore haut au-dessus d'une mer arctique sombre, un pic rocheux à l'horizon sur la droite et, sur la gauche, deux rochers dans l'eau et une bouteille avec une lettre dedans sur le sable.",
+ "de": "Der Strand von Unstad auf den Lofoten bei Nacht, illustriert: der Vollmond und das Polarlicht hoch über einem dunklen arktischen Meer, rechts ein Felsgipfel am Horizont, links zwei Felsen im Wasser und eine Flasche mit einem Brief darin im Sand.",
+ "pt-BR": "A praia de Unstad, nas Lofoten, à noite, ilustrada: a lua cheia e a aurora no alto, sobre um mar ártico escuro, um pico de rocha no horizonte à direita e, à esquerda, duas pedras na água e uma garrafa com uma carta dentro na areia.",
+ "ja": "イラストで描かれた、夜のウンスタッド（ロフォーテン）の浜。暗い北極の海の上の高い空に満月とオーロラ、右手の水平線に岩の峰、左手には水の中の岩がふたつと、砂の上の手紙の入った瓶。"},
 
-"Unstad, in the Lofoten, at night: one of the 250 beaches drawn by hand.": {
- "it": "Unstad, alle Lofoten, di notte: una delle 250 spiagge disegnate a mano.",
- "es": "Unstad, en las Lofoten, de noche: una de las 250 playas dibujadas a mano.",
- "fr": "Unstad, aux Lofoten, la nuit : l'une des 250 plages dessinées à la main.",
- "de": "Unstad auf den Lofoten bei Nacht: einer der 250 von Hand gezeichneten Strände.",
- "pt-BR": "Unstad, nas Lofoten, à noite: uma das 250 praias desenhadas à mão.",
- "ja": "夜のロフォーテン、ウンスタッド。手描きの浜 250 のひとつ。"},
+"Unstad, in the Lofoten, at night: one of the 250 illustrated beaches.": {
+ "it": "Unstad, alle Lofoten, di notte: una delle 250 spiagge illustrate.",
+ "es": "Unstad, en las Lofoten, de noche: una de las 250 playas ilustradas.",
+ "fr": "Unstad, aux Lofoten, la nuit : l'une des 250 plages illustrées.",
+ "de": "Unstad auf den Lofoten bei Nacht: einer der 250 illustrierten Strände.",
+ "pt-BR": "Unstad, nas Lofoten, à noite: uma das 250 praias ilustradas.",
+ "ja": "夜のロフォーテン、ウンスタッド。イラストで描かれた浜 250 のひとつ。"},
 
 "In one paragraph": {
  "it": "In un paragrafo",
@@ -662,13 +662,13 @@ SITO = {
  "pt-BR": "Em um parágrafo",
  "ja": "一段落で"},
 
-"Bottlegram is a slow messaging app for people who will never meet. You write a letter, seal it in a bottle and give it to the current. Six to thirty-six hours later it washes up on one of 250 beaches drawn by hand, each at its real coordinates, and another castaway finds it. If they write back, you take turns, one letter each. Bottlegram is free and coming soon to iPhone and Android.": {
- "it": "Bottlegram è un'app di messaggi lenti fra persone che non si incontreranno mai. Scrivi una lettera, la chiudi in una bottiglia e la affidi alla corrente. Da sei a trentasei ore dopo approda su una di 250 spiagge disegnate a mano, ognuna alle sue coordinate vere, e un altro naufrago la trova. Se risponde, vi date il turno, una lettera a testa. Bottlegram è gratis e arriva presto su iPhone e Android.",
- "es": "Bottlegram es una app de mensajes lentos entre personas que nunca se conocerán. Escribes una carta, la cierras en una botella y la entregas a la corriente. Entre seis y treinta y seis horas después llega a una de 250 playas dibujadas a mano, cada una en sus coordenadas reales, y otro náufrago la encuentra. Si contesta, os turnáis, una carta cada uno. Bottlegram es gratis y llega pronto a iPhone y Android.",
- "fr": "Bottlegram est une messagerie lente entre des personnes qui ne se rencontreront jamais. Vous écrivez une lettre, vous la scellez dans une bouteille et vous la confiez au courant. Six à trente-six heures plus tard, elle échoue sur l'une de 250 plages dessinées à la main, chacune à ses vraies coordonnées, et un autre naufragé la trouve. S'il répond, vous écrivez chacun à votre tour, une lettre chacun. Bottlegram est gratuit et arrive bientôt sur iPhone et Android.",
- "de": "Bottlegram ist eine App für langsame Nachrichten zwischen Menschen, die sich nie begegnen werden. Sie schreiben einen Brief, verschließen ihn in einer Flasche und übergeben ihn der Strömung. Sechs bis sechsunddreißig Stunden später wird er an einen von 250 von Hand gezeichneten Stränden gespült, jeder an seinen echten Koordinaten, und ein anderer Schiffbrüchiger findet ihn. Antwortet er, schreiben Sie abwechselnd, ein Brief nach dem anderen. Bottlegram ist kostenlos und kommt bald auf iPhone und Android.",
- "pt-BR": "Bottlegram é um app de mensagens lentas entre pessoas que nunca vão se conhecer. Você escreve uma carta, fecha numa garrafa e entrega à correnteza. De seis a trinta e seis horas depois ela chega a uma de 250 praias desenhadas à mão, cada uma nas suas coordenadas reais, e outro náufrago a encontra. Se ele responder, vocês se revezam, uma carta de cada vez. Bottlegram é grátis e chega em breve ao iPhone e ao Android.",
- "ja": "Bottlegram は、一生会うことのない人どうしの、ゆっくり届くメッセージアプリです。手紙を書き、瓶に封じ、潮に託します。六時間から三十六時間後、それは実在の座標にある 250 の手描きの浜のどれかに流れ着き、別の漂着者が見つけます。返事が来れば、一通ずつ交互に書いていきます。Bottlegram は無料で、まもなく iPhone と Android に登場します。"},
+"Bottlegram is a slow messaging app for people who will never meet. You write a letter, seal it in a bottle and give it to the current. Six to thirty-six hours later it washes up on one of 250 illustrated beaches, each at its real coordinates, and another castaway finds it. If they write back, you take turns, one letter each. Bottlegram is free and coming soon to iPhone and Android.": {
+ "it": "Bottlegram è un'app di messaggi lenti fra persone che non si incontreranno mai. Scrivi una lettera, la chiudi in una bottiglia e la affidi alla corrente. Da sei a trentasei ore dopo approda su una di 250 spiagge illustrate, ognuna alle sue coordinate vere, e un altro naufrago la trova. Se risponde, vi date il turno, una lettera a testa. Bottlegram è gratis e arriva presto su iPhone e Android.",
+ "es": "Bottlegram es una app de mensajes lentos entre personas que nunca se conocerán. Escribes una carta, la cierras en una botella y la entregas a la corriente. Entre seis y treinta y seis horas después llega a una de 250 playas ilustradas, cada una en sus coordenadas reales, y otro náufrago la encuentra. Si contesta, os turnáis, una carta cada uno. Bottlegram es gratis y llega pronto a iPhone y Android.",
+ "fr": "Bottlegram est une messagerie lente entre des personnes qui ne se rencontreront jamais. Vous écrivez une lettre, vous la scellez dans une bouteille et vous la confiez au courant. Six à trente-six heures plus tard, elle échoue sur l'une de 250 plages illustrées, chacune à ses vraies coordonnées, et un autre naufragé la trouve. S'il répond, vous écrivez chacun à votre tour, une lettre chacun. Bottlegram est gratuit et arrive bientôt sur iPhone et Android.",
+ "de": "Bottlegram ist eine App für langsame Nachrichten zwischen Menschen, die sich nie begegnen werden. Sie schreiben einen Brief, verschließen ihn in einer Flasche und übergeben ihn der Strömung. Sechs bis sechsunddreißig Stunden später wird er an einen von 250 illustrierten Stränden gespült, jeder an seinen echten Koordinaten, und ein anderer Schiffbrüchiger findet ihn. Antwortet er, schreiben Sie abwechselnd, ein Brief nach dem anderen. Bottlegram ist kostenlos und kommt bald auf iPhone und Android.",
+ "pt-BR": "Bottlegram é um app de mensagens lentas entre pessoas que nunca vão se conhecer. Você escreve uma carta, fecha numa garrafa e entrega à correnteza. De seis a trinta e seis horas depois ela chega a uma de 250 praias ilustradas, cada uma nas suas coordenadas reais, e outro náufrago a encontra. Se ele responder, vocês se revezam, uma carta de cada vez. Bottlegram é grátis e chega em breve ao iPhone e ao Android.",
+ "ja": "Bottlegram は、一生会うことのない人どうしの、ゆっくり届くメッセージアプリです。手紙を書き、瓶に封じ、潮に託します。六時間から三十六時間後、それは実在の座標にある 250 のイラストで描かれた浜のどれかに流れ着き、別の漂着者が見つけます。返事が来れば、一通ずつ交互に書いていきます。Bottlegram は無料で、まもなく iPhone と Android に登場します。"},
 
 "The story": {
  "it": "La storia",
@@ -702,13 +702,13 @@ SITO = {
  "pt-BR": "Nunca encontrei nenhuma.",
  "ja": "一度も見つかりませんでした。"},
 
-"So I built it. Two hundred and fifty beaches drawn by hand, and a tide that carries a bottle along the real sea route between two coasts, taking the time that much water would take.": {
- "it": "Così me la sono costruita. Duecentocinquanta spiagge disegnate a mano, e una marea che porta una bottiglia lungo la rotta di mare vera fra due coste, prendendosi il tempo che ci vorrebbe per tutta quell'acqua.",
- "es": "Así que me la construí. Doscientas cincuenta playas dibujadas a mano, y una marea que lleva una botella por la ruta marina real entre dos costas, tomándose el tiempo que haría falta para toda esa agua.",
- "fr": "Alors je l'ai construite. Deux cent cinquante plages dessinées à la main, et une marée qui porte une bouteille le long de la vraie route maritime entre deux côtes, en prenant le temps qu'il faudrait pour toute cette eau.",
- "de": "Also habe ich sie gebaut. Zweihundertfünfzig von Hand gezeichnete Strände und eine Tide, die eine Flasche entlang der echten Seeroute zwischen zwei Küsten trägt und sich dafür die Zeit nimmt, die all dieses Wasser brauchen würde.",
- "pt-BR": "Então eu a construí. Duzentas e cinquenta praias desenhadas à mão, e uma maré que leva uma garrafa pela rota marítima real entre duas costas, levando o tempo que toda aquela água levaria.",
- "ja": "だから自分で作りました。手で描いた二百五十の浜と、二つの海岸のあいだの実際の航路に沿って瓶を運ぶ潮。それだけの海を渡るのにかかるはずの時間を、そのままかけて。"},
+"So I built it. Two hundred and fifty illustrated beaches, and a tide that carries a bottle along the real sea route between two coasts, taking the time that much water would take.": {
+ "it": "Così me la sono costruita. Duecentocinquanta spiagge illustrate, e una marea che porta una bottiglia lungo la rotta di mare vera fra due coste, prendendosi il tempo che ci vorrebbe per tutta quell'acqua.",
+ "es": "Así que me la construí. Doscientas cincuenta playas ilustradas, y una marea que lleva una botella por la ruta marina real entre dos costas, tomándose el tiempo que haría falta para toda esa agua.",
+ "fr": "Alors je l'ai construite. Deux cent cinquante plages illustrées, et une marée qui porte une bouteille le long de la vraie route maritime entre deux côtes, en prenant le temps qu'il faudrait pour toute cette eau.",
+ "de": "Also habe ich sie gebaut. Zweihundertfünfzig illustrierte Strände und eine Tide, die eine Flasche entlang der echten Seeroute zwischen zwei Küsten trägt und sich dafür die Zeit nimmt, die all dieses Wasser brauchen würde.",
+ "pt-BR": "Então eu a construí. Duzentas e cinquenta praias ilustradas, e uma maré que leva uma garrafa pela rota marítima real entre duas costas, levando o tempo que toda aquela água levaria.",
+ "ja": "だから自分で作りました。イラストで描かれた二百五十の浜と、二つの海岸のあいだの実際の航路に沿って瓶を運ぶ潮。それだけの海を渡るのにかかるはずの時間を、そのままかけて。"},
 
 "Tomorrow, a bottle from someone you do not know will wash up on your sand. That is the whole app.": {
  "it": "Domani sulla tua sabbia arriverà la bottiglia di qualcuno che non conosci. L'app è tutta qui.",
@@ -914,13 +914,13 @@ SITO = {
  "pt-BR": "Inglês, italiano, alemão, espanhol, francês, japonês, português do Brasil",
  "ja": "英語、イタリア語、ドイツ語、スペイン語、フランス語、日本語、ブラジルポルトガル語"},
 
-"beaches drawn by hand, each one different at dawn, at midday, at dusk and at night": {
- "it": "spiagge disegnate a mano, ognuna diversa all'alba, a mezzogiorno, al tramonto e di notte",
- "es": "playas dibujadas a mano, cada una distinta al alba, al mediodía, al atardecer y de noche",
- "fr": "plages dessinées à la main, chacune différente à l'aube, à midi, au crépuscule et la nuit",
- "de": "von Hand gezeichnete Strände, jeder anders im Morgengrauen, mittags, in der Dämmerung und nachts",
- "pt-BR": "praias desenhadas à mão, cada uma diferente ao amanhecer, ao meio-dia, ao entardecer e à noite",
- "ja": "手描きの浜。夜明け、正午、夕暮れ、夜でそれぞれ違う表情になる"},
+"illustrated beaches, each one different at dawn, at midday, at dusk and at night": {
+ "it": "spiagge illustrate, ognuna diversa all'alba, a mezzogiorno, al tramonto e di notte",
+ "es": "playas ilustradas, cada una distinta al alba, al mediodía, al atardecer y de noche",
+ "fr": "plages illustrées, chacune différente à l'aube, à midi, au crépuscule et la nuit",
+ "de": "illustrierte Strände, jeder anders im Morgengrauen, mittags, in der Dämmerung und nachts",
+ "pt-BR": "praias ilustradas, cada uma diferente ao amanhecer, ao meio-dia, ao entardecer e à noite",
+ "ja": "イラストで描かれた浜。夜明け、正午、夕暮れ、夜でそれぞれ違う表情になる"},
 
 "sea routes between them, every one measured around the real coastline": {
  "it": "rotte di mare fra loro, ognuna misurata attorno alla costa vera",
@@ -1777,13 +1777,13 @@ SITO = {
  "pt-BR": "Contato de imprensa",
  "ja": "報道関係のお問い合わせ"},
 
-"250 beaches drawn by hand · 31,125 sea routes · three bottles a day · six to thirty-six hours a crossing": {
- "it": "250 spiagge disegnate a mano · 31.125 rotte di mare · tre bottiglie al giorno · da sei a trentasei ore per una traversata",
- "es": "250 playas dibujadas a mano · 31.125 rutas marinas · tres botellas al día · de seis a treinta y seis horas por travesía",
- "fr": "250 plages dessinées à la main · 31 125 routes maritimes · trois bouteilles par jour · six à trente-six heures par traversée",
- "de": "250 von Hand gezeichnete Strände · 31.125 Seerouten · drei Flaschen am Tag · sechs bis sechsunddreißig Stunden pro Überfahrt",
- "pt-BR": "250 praias desenhadas à mão · 31.125 rotas marítimas · três garrafas por dia · de seis a trinta e seis horas por travessia",
- "ja": "手描きの浜 250・海の航路 31,125・一日に瓶 3 本・一度の航海に 6〜36 時間"},
+"250 illustrated beaches · 31,125 sea routes · three bottles a day · six to thirty-six hours a crossing": {
+ "it": "250 spiagge illustrate · 31.125 rotte di mare · tre bottiglie al giorno · da sei a trentasei ore per una traversata",
+ "es": "250 playas ilustradas · 31.125 rutas marinas · tres botellas al día · de seis a treinta y seis horas por travesía",
+ "fr": "250 plages illustrées · 31 125 routes maritimes · trois bouteilles par jour · six à trente-six heures par traversée",
+ "de": "250 illustrierte Strände · 31.125 Seerouten · drei Flaschen am Tag · sechs bis sechsunddreißig Stunden pro Überfahrt",
+ "pt-BR": "250 praias ilustradas · 31.125 rotas marítimas · três garrafas por dia · de seis a trinta e seis horas por travessia",
+ "ja": "イラストで描かれた浜 250・海の航路 31,125・一日に瓶 3 本・一度の航海に 6〜36 時間"},
 
 "Download the press kit": {
  "it": "Scarica il press kit",
@@ -1817,13 +1817,13 @@ SITO = {
  "pt-BR": "Sobre o Bottlegram",
  "ja": "Bottlegram について"},
 
-"Bottlegram is a slow messaging app made by Francesco Gola, an Italian seascape photographer. Each castaway writes a letter, seals it in a bottle, and the current carries it to another castaway's beach somewhere in the world, six to thirty-six hours later. The sea has 250 beaches drawn by hand, at real coordinates, joined by 31,125 routes measured around real coastlines. Bottlegram is free, with optional purchases in the Wreck Emporium, and is coming soon to iPhone and Android.": {
- "it": "Bottlegram è un'app di messaggi lenti creata da Francesco Gola, fotografo italiano di paesaggio marino. Ogni naufrago scrive una lettera, la chiude in una bottiglia, e la corrente la porta sulla spiaggia di un altro naufrago da qualche parte nel mondo, da sei a trentasei ore dopo. Il mare ha 250 spiagge disegnate a mano, alle loro coordinate vere, unite da 31.125 rotte misurate attorno alle coste vere. Bottlegram è gratis, con acquisti facoltativi nell'Emporio del Relitto, e arriva presto su iPhone e Android.",
- "es": "Bottlegram es una app de mensajes lentos creada por Francesco Gola, fotógrafo italiano de paisaje marino. Cada náufrago escribe una carta, la cierra en una botella, y la corriente la lleva a la playa de otro náufrago en algún lugar del mundo, entre seis y treinta y seis horas después. El mar tiene 250 playas dibujadas a mano, en sus coordenadas reales, unidas por 31.125 rutas medidas alrededor de las costas reales. Bottlegram es gratis, con compras opcionales en el Emporio del Naufragio, y llega pronto a iPhone y Android.",
- "fr": "Bottlegram est une messagerie lente créée par Francesco Gola, photographe italien de paysages marins. Chaque naufragé écrit une lettre, la scelle dans une bouteille, et le courant la porte sur la plage d'un autre naufragé, quelque part dans le monde, six à trente-six heures plus tard. La mer compte 250 plages dessinées à la main, à leurs vraies coordonnées, reliées par 31 125 routes mesurées autour des vraies côtes. Bottlegram est gratuit, avec des achats facultatifs dans l'Emporium de l'Épave, et arrive bientôt sur iPhone et Android.",
- "de": "Bottlegram ist eine App für langsame Nachrichten von Francesco Gola, einem italienischen Seelandschaftsfotografen. Jeder Schiffbrüchige schreibt einen Brief, verschließt ihn in einer Flasche, und die Strömung trägt ihn sechs bis sechsunddreißig Stunden später an den Strand eines anderen Schiffbrüchigen, irgendwo auf der Welt. Das Meer hat 250 von Hand gezeichnete Strände an ihren echten Koordinaten, verbunden durch 31.125 Routen, die entlang der echten Küsten gemessen sind. Bottlegram ist kostenlos, mit optionalen Käufen im Kontor des Wracks, und kommt bald auf iPhone und Android.",
- "pt-BR": "Bottlegram é um app de mensagens lentas criado por Francesco Gola, fotógrafo italiano de paisagem marinha. Cada náufrago escreve uma carta, fecha numa garrafa, e a correnteza a leva até a praia de outro náufrago em algum lugar do mundo, de seis a trinta e seis horas depois. O mar tem 250 praias desenhadas à mão, nas suas coordenadas reais, ligadas por 31.125 rotas medidas ao redor das costas reais. Bottlegram é grátis, com compras opcionais no Empório do Naufrágio, e chega em breve ao iPhone e ao Android.",
- "ja": "Bottlegram は、イタリアの海景写真家フランチェスコ・ゴーラが作った、ゆっくり届くメッセージアプリです。漂着者はそれぞれ手紙を書いて瓶に封じ、潮がそれを六時間から三十六時間かけて、世界のどこかにいる別の漂着者の浜へ運びます。海には実在の座標にある 250 の手描きの浜があり、実際の海岸線に沿って測った 31,125 の航路で結ばれています。Bottlegram は無料で、難破商館での購入は任意です。まもなく iPhone と Android に登場します。"},
+"Bottlegram is a slow messaging app made by Francesco Gola, an Italian seascape photographer. Each castaway writes a letter, seals it in a bottle, and the current carries it to another castaway's beach somewhere in the world, six to thirty-six hours later. The sea has 250 illustrated beaches at real coordinates, joined by 31,125 routes measured around real coastlines. Bottlegram is free, with optional purchases in the Wreck Emporium, and is coming soon to iPhone and Android.": {
+ "it": "Bottlegram è un'app di messaggi lenti creata da Francesco Gola, fotografo italiano di paesaggio marino. Ogni naufrago scrive una lettera, la chiude in una bottiglia, e la corrente la porta sulla spiaggia di un altro naufrago da qualche parte nel mondo, da sei a trentasei ore dopo. Il mare ha 250 spiagge illustrate alle loro coordinate vere, unite da 31.125 rotte misurate attorno alle coste vere. Bottlegram è gratis, con acquisti facoltativi nell'Emporio del Relitto, e arriva presto su iPhone e Android.",
+ "es": "Bottlegram es una app de mensajes lentos creada por Francesco Gola, fotógrafo italiano de paisaje marino. Cada náufrago escribe una carta, la cierra en una botella, y la corriente la lleva a la playa de otro náufrago en algún lugar del mundo, entre seis y treinta y seis horas después. El mar tiene 250 playas ilustradas en sus coordenadas reales, unidas por 31.125 rutas medidas alrededor de las costas reales. Bottlegram es gratis, con compras opcionales en el Emporio del Naufragio, y llega pronto a iPhone y Android.",
+ "fr": "Bottlegram est une messagerie lente créée par Francesco Gola, photographe italien de paysages marins. Chaque naufragé écrit une lettre, la scelle dans une bouteille, et le courant la porte sur la plage d'un autre naufragé, quelque part dans le monde, six à trente-six heures plus tard. La mer compte 250 plages illustrées à leurs vraies coordonnées, reliées par 31 125 routes mesurées autour des vraies côtes. Bottlegram est gratuit, avec des achats facultatifs dans l'Emporium de l'Épave, et arrive bientôt sur iPhone et Android.",
+ "de": "Bottlegram ist eine App für langsame Nachrichten von Francesco Gola, einem italienischen Seelandschaftsfotografen. Jeder Schiffbrüchige schreibt einen Brief, verschließt ihn in einer Flasche, und die Strömung trägt ihn sechs bis sechsunddreißig Stunden später an den Strand eines anderen Schiffbrüchigen, irgendwo auf der Welt. Das Meer hat 250 illustrierte Strände an ihren echten Koordinaten, verbunden durch 31.125 Routen, die entlang der echten Küsten gemessen sind. Bottlegram ist kostenlos, mit optionalen Käufen im Kontor des Wracks, und kommt bald auf iPhone und Android.",
+ "pt-BR": "Bottlegram é um app de mensagens lentas criado por Francesco Gola, fotógrafo italiano de paisagem marinha. Cada náufrago escreve uma carta, fecha numa garrafa, e a correnteza a leva até a praia de outro náufrago em algum lugar do mundo, de seis a trinta e seis horas depois. O mar tem 250 praias ilustradas nas suas coordenadas reais, ligadas por 31.125 rotas medidas ao redor das costas reais. Bottlegram é grátis, com compras opcionais no Empório do Naufrágio, e chega em breve ao iPhone e ao Android.",
+ "ja": "Bottlegram は、イタリアの海景写真家フランチェスコ・ゴーラが作った、ゆっくり届くメッセージアプリです。漂着者はそれぞれ手紙を書いて瓶に封じ、潮がそれを六時間から三十六時間かけて、世界のどこかにいる別の漂着者の浜へ運びます。海には実在の座標にある 250 のイラストで描かれた浜があり、実際の海岸線に沿って測った 31,125 の航路で結ばれています。Bottlegram は無料で、難破商館での購入は任意です。まもなく iPhone と Android に登場します。"},
 
 "About Francesco Gola": {
  "it": "Francesco Gola, in breve",
@@ -1940,13 +1940,13 @@ SITO = {
  "pt-BR": "Responda e espere a maré",
  "ja": "返事を書いて、潮を待つ"},
 
-"250 real beaches, drawn by hand": {
- "it": "250 spiagge vere, disegnate a mano",
- "es": "250 playas dibujadas a mano",
- "fr": "250 vraies plages, faites main",
- "de": "250 echte Orte, handgezeichnet",
- "pt-BR": "250 praias reais, feitas à mão",
- "ja": "実在の浜、250か所を手描きで"},
+"250 real beaches, illustrated": {
+ "it": "250 spiagge vere, illustrate",
+ "es": "250 playas ilustradas",
+ "fr": "250 vraies plages, illustrées",
+ "de": "250 echte Orte, illustriert",
+ "pt-BR": "250 praias reais, ilustradas",
+ "ja": "実在の浜、250か所をイラストで"},
 
 "From Lofoten to Bora Bora": {
  "it": "Dalle Lofoten a Bora Bora",
@@ -2584,13 +2584,13 @@ SITO = {
  "ja": "削除のご依頼や、データについてのご質問は："},
 
 
-"Two iPhone screens, each with a beach drawn by hand. On the left, Unstad in the Lofoten, Norway, at night, with the aurora and the moon over a dark sea and two bottles on the sand. On the right, Matira Beach on Bora Bora by day, with turquoise water, a palm and a bottle on the sand. Between them, the words «From Lofoten to Bora Bora».": {
- "it": "Due schermi di iPhone, ciascuno con una spiaggia disegnata a mano. A sinistra Unstad, alle Lofoten, in Norvegia, di notte, con l'aurora e la luna sopra un mare scuro e due bottiglie sulla sabbia. A destra Matira Beach, a Bora Bora, di giorno, con l'acqua turchese, una palma e una bottiglia sulla sabbia. In mezzo, le parole «Dalle Lofoten a Bora Bora».",
- "es": "Dos pantallas de iPhone, cada una con una playa dibujada a mano. A la izquierda, Unstad, en las Lofoten, Noruega, de noche, con la aurora y la luna sobre un mar oscuro y dos botellas en la arena. A la derecha, Matira Beach, en Bora Bora, de día, con agua turquesa, una palmera y una botella en la arena. Entre ambas, las palabras «De las Lofoten a Bora Bora».",
- "fr": "Deux écrans d'iPhone, chacun avec une plage dessinée à la main. À gauche, Unstad, aux Lofoten, en Norvège, la nuit, avec l'aurore et la lune au-dessus d'une mer sombre et deux bouteilles sur le sable. À droite, Matira Beach, à Bora Bora, le jour, avec une eau turquoise, un palmier et une bouteille sur le sable. Entre les deux, les mots « Des Lofoten à Bora Bora ».",
- "de": "Zwei iPhone-Bildschirme, jeder mit einem von Hand gezeichneten Strand. Links Unstad auf den Lofoten in Norwegen bei Nacht, mit dem Polarlicht und dem Mond über einem dunklen Meer und zwei Flaschen im Sand. Rechts Matira Beach auf Bora Bora bei Tag, mit türkisem Wasser, einer Palme und einer Flasche im Sand. Dazwischen die Worte «Von den Lofoten bis Bora Bora».",
- "pt-BR": "Duas telas de iPhone, cada uma com uma praia desenhada à mão. À esquerda, Unstad, nas Lofoten, na Noruega, à noite, com a aurora e a lua sobre um mar escuro e duas garrafas na areia. À direita, Matira Beach, em Bora Bora, de dia, com água turquesa, uma palmeira e uma garrafa na areia. Entre elas, as palavras «Das Lofoten a Bora Bora».",
- "ja": "二つの iPhone の画面に、手描きの浜がひとつずつ。左は夜のウンスタッド（ノルウェー、ロフォーテン）で、暗い海の上にオーロラと月、砂の上に瓶がふたつ。右は昼のボラボラ島のマティラ・ビーチで、ターコイズの海とヤシ、砂の上に瓶がひとつ。その間には「ロフォーテンからボラボラまで」の文字。"},
+"Two iPhone screens, each with an illustrated beach. On the left, Unstad in the Lofoten, Norway, at night, with the aurora and the moon over a dark sea and two bottles on the sand. On the right, Matira Beach on Bora Bora by day, with turquoise water, a palm and a bottle on the sand. Between them, the words «From Lofoten to Bora Bora».": {
+ "it": "Due schermi di iPhone, ciascuno con una spiaggia illustrata. A sinistra Unstad, alle Lofoten, in Norvegia, di notte, con l'aurora e la luna sopra un mare scuro e due bottiglie sulla sabbia. A destra Matira Beach, a Bora Bora, di giorno, con l'acqua turchese, una palma e una bottiglia sulla sabbia. In mezzo, le parole «Dalle Lofoten a Bora Bora».",
+ "es": "Dos pantallas de iPhone, cada una con una playa ilustrada. A la izquierda, Unstad, en las Lofoten, Noruega, de noche, con la aurora y la luna sobre un mar oscuro y dos botellas en la arena. A la derecha, Matira Beach, en Bora Bora, de día, con agua turquesa, una palmera y una botella en la arena. Entre ambas, las palabras «De las Lofoten a Bora Bora».",
+ "fr": "Deux écrans d'iPhone, chacun avec une plage illustrée. À gauche, Unstad, aux Lofoten, en Norvège, la nuit, avec l'aurore et la lune au-dessus d'une mer sombre et deux bouteilles sur le sable. À droite, Matira Beach, à Bora Bora, le jour, avec une eau turquoise, un palmier et une bouteille sur le sable. Entre les deux, les mots « Des Lofoten à Bora Bora ».",
+ "de": "Zwei iPhone-Bildschirme, jeder mit einem illustrierten Strand. Links Unstad auf den Lofoten in Norwegen bei Nacht, mit dem Polarlicht und dem Mond über einem dunklen Meer und zwei Flaschen im Sand. Rechts Matira Beach auf Bora Bora bei Tag, mit türkisem Wasser, einer Palme und einer Flasche im Sand. Dazwischen die Worte «Von den Lofoten bis Bora Bora».",
+ "pt-BR": "Duas telas de iPhone, cada uma com uma praia ilustrada. À esquerda, Unstad, nas Lofoten, na Noruega, à noite, com a aurora e a lua sobre um mar escuro e duas garrafas na areia. À direita, Matira Beach, em Bora Bora, de dia, com água turquesa, uma palmeira e uma garrafa na areia. Entre elas, as palavras «Das Lofoten a Bora Bora».",
+ "ja": "二つの iPhone の画面に、イラストで描かれた浜がひとつずつ。左は夜のウンスタッド（ノルウェー、ロフォーテン）で、暗い海の上にオーロラと月、砂の上に瓶がふたつ。右は昼のボラボラ島のマティラ・ビーチで、ターコイズの海とヤシ、砂の上に瓶がひとつ。その間には「ロフォーテンからボラボラまで」の文字。"},
 
 "Two beaches in the app, with bottles on the sand: Unstad in the Lofoten at night, and Matira Beach on Bora Bora by day.": {
  "it": "Due spiagge nell'app, con le bottiglie sulla sabbia: Unstad, alle Lofoten, di notte, e Matira Beach, a Bora Bora, di giorno.",
