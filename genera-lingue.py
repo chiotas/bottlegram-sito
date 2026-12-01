@@ -1010,21 +1010,21 @@ SITO = {
  "pt-BR": "Experimente antes de abrir",
  "ja": "公開前に試す"},
 
-"On December 1 the sea opens to the press, before everyone else. Write to bottlegram@bulbmode.com, and that morning you'll get a TestFlight link for iPhone and a Google Play test link for Android, with a beach of your own.": {
- "it": "Il 1° dicembre il mare apre alla stampa, prima di tutti gli altri. Scrivi a bottlegram@bulbmode.com, e quella mattina riceverai un link TestFlight per iPhone e un link di prova di Google Play per Android, con una spiaggia tua.",
- "es": "El 1 de diciembre el mar abre a la prensa, antes que al resto. Escribe a bottlegram@bulbmode.com y esa mañana recibirás un enlace de TestFlight para iPhone y un enlace de prueba de Google Play para Android, con una playa propia.",
- "fr": "Le 1er décembre, la mer ouvre à la presse, avant tout le monde. Écrivez à bottlegram@bulbmode.com : ce matin-là, vous recevrez un lien TestFlight pour iPhone et un lien de test Google Play pour Android, avec une plage à vous.",
- "de": "Am 1. Dezember öffnet das Meer für die Presse, vor allen anderen. Schreiben Sie an bottlegram@bulbmode.com, und an diesem Morgen erhalten Sie einen TestFlight-Link für das iPhone und einen Google-Play-Testlink für Android, dazu einen eigenen Strand.",
- "pt-BR": "Em 1º de dezembro o mar abre para a imprensa, antes de todo mundo. Escreva para bottlegram@bulbmode.com e, nessa manhã, você recebe um link do TestFlight para iPhone e um link de teste do Google Play para Android, com uma praia sua.",
- "ja": "12月1日、海はほかのみなさんより早く、プレスに開きます。bottlegram@bulbmode.com までご連絡いただければ、その日の朝に iPhone 用の TestFlight のリンクと Android 用の Google Play のテストリンクを、あなた専用の浜と一緒にお送りします。"},
+"The sea is open to the press, before everyone else. On iPhone, Bottlegram installs through TestFlight. On Android, join the press group first, then become a tester on Google Play. Either way, you start with a beach of your own.": {
+ "it": "Il mare è aperto alla stampa, prima di tutti gli altri. Su iPhone, Bottlegram si installa con TestFlight. Su Android, entra prima nel gruppo della stampa, poi diventa tester su Google Play. In tutti e due i casi cominci con una spiaggia tua.",
+ "es": "El mar está abierto a la prensa, antes que al resto. En iPhone, Bottlegram se instala con TestFlight. En Android, únete primero al grupo de prensa y luego hazte tester en Google Play. En los dos casos empiezas con una playa propia.",
+ "fr": "La mer est ouverte à la presse, avant tout le monde. Sur iPhone, Bottlegram s'installe avec TestFlight. Sur Android, rejoignez d'abord le groupe presse, puis devenez testeur sur Google Play. Dans les deux cas, vous commencez avec une plage à vous.",
+ "de": "Das Meer ist für die Presse geöffnet, vor allen anderen. Auf dem iPhone installieren Sie Bottlegram über TestFlight. Auf Android treten Sie zuerst der Pressegruppe bei und werden dann Tester bei Google Play. In beiden Fällen beginnen Sie mit einem eigenen Strand.",
+ "pt-BR": "O mar está aberto para a imprensa, antes de todo mundo. No iPhone, o Bottlegram se instala pelo TestFlight. No Android, entre primeiro no grupo da imprensa e depois vire testador no Google Play. Nos dois casos, você começa com uma praia sua.",
+ "ja": "海は、ほかのみなさんより早く、プレスに開いています。iPhone では TestFlight からインストールできます。Android では、まずプレス用のグループに参加し、そのあと Google Play でテスターになってください。どちらの場合も、あなた専用の浜から始まります。"},
 
-"The same address reaches Francesco directly for an interview, a question, or any detail beyond this page.": {
- "it": "Lo stesso indirizzo arriva direttamente a Francesco per un'intervista, una domanda, o qualunque dettaglio oltre questa pagina.",
- "es": "La misma dirección llega directamente a Francesco para una entrevista, una pregunta o cualquier detalle más allá de esta página.",
- "fr": "La même adresse joint directement Francesco pour une interview, une question, ou tout détail au-delà de cette page.",
- "de": "Dieselbe Adresse erreicht Francesco direkt, für ein Interview, eine Frage oder jedes Detail über diese Seite hinaus.",
- "pt-BR": "O mesmo endereço chega diretamente ao Francesco para uma entrevista, uma pergunta ou qualquer detalhe além desta página.",
- "ja": "同じアドレスはフランチェスコ本人に直接届きます。取材のご依頼、ご質問、このページの先の詳細などはこちらへ。"},
+"For an interview, a question, or a link that will not open, this address reaches Francesco directly:": {
+ "it": "Per un'intervista, una domanda, o un link che non si apre, questo indirizzo arriva direttamente a Francesco:",
+ "es": "Para una entrevista, una pregunta o un enlace que no se abre, esta dirección llega directamente a Francesco:",
+ "fr": "Pour une interview, une question, ou un lien qui ne s'ouvre pas, cette adresse joint directement Francesco :",
+ "de": "Für ein Interview, eine Frage oder einen Link, der sich nicht öffnet, erreicht diese Adresse Francesco direkt:",
+ "pt-BR": "Para uma entrevista, uma pergunta ou um link que não abre, este endereço chega diretamente ao Francesco:",
+ "ja": "取材のご依頼、ご質問、リンクが開かないときは、こちらのアドレスがフランチェスコ本人に直接届きます："},
 
 "The beach": {
  "it": "La spiaggia",
@@ -2624,13 +2624,37 @@ SITO = {
  "pt-BR": "Disponível no Google Play",
  "ja": "Google Play で手に入れよう"},
 
-"Press preview from December 1 · write to bottlegram@bulbmode.com": {
- "it": "Anteprima per la stampa dal 1° dicembre · scrivi a bottlegram@bulbmode.com",
- "es": "Avance para la prensa desde el 1 de diciembre · escribe a bottlegram@bulbmode.com",
- "fr": "Avant-première presse dès le 1er décembre · écrivez à bottlegram@bulbmode.com",
- "de": "Presse-Vorschau ab dem 1. Dezember · schreiben Sie an bottlegram@bulbmode.com",
- "pt-BR": "Prévia para a imprensa a partir de 1º de dezembro · escreva para bottlegram@bulbmode.com",
- "ja": "12月1日からプレス向けに先行公開 · bottlegram@bulbmode.com までご連絡ください"},
+"The press preview is open · try it on iPhone and Android": {
+ "it": "L'anteprima per la stampa è aperta · provala su iPhone e Android",
+ "es": "El avance para la prensa está abierto · pruébala en iPhone y Android",
+ "fr": "L'avant-première presse est ouverte · essayez-la sur iPhone et Android",
+ "de": "Die Presse-Vorschau ist geöffnet · probieren Sie es auf iPhone und Android aus",
+ "pt-BR": "A prévia para a imprensa está aberta · experimente no iPhone e no Android",
+ "ja": "プレス向け先行公開が始まりました · iPhone と Android で試せます"},
+
+"TestFlight for iPhone": {
+ "it": "TestFlight per iPhone",
+ "es": "TestFlight para iPhone",
+ "fr": "TestFlight pour iPhone",
+ "de": "TestFlight für das iPhone",
+ "pt-BR": "TestFlight para iPhone",
+ "ja": "iPhone 用 TestFlight"},
+
+"Android · 1. Join the press group": {
+ "it": "Android · 1. Entra nel gruppo della stampa",
+ "es": "Android · 1. Únete al grupo de prensa",
+ "fr": "Android · 1. Rejoindre le groupe presse",
+ "de": "Android · 1. Der Pressegruppe beitreten",
+ "pt-BR": "Android · 1. Entre no grupo da imprensa",
+ "ja": "Android · 1. プレス用グループに参加"},
+
+"Android · 2. Test on Google Play": {
+ "it": "Android · 2. Prova su Google Play",
+ "es": "Android · 2. Prueba en Google Play",
+ "fr": "Android · 2. Tester sur Google Play",
+ "de": "Android · 2. Auf Google Play testen",
+ "pt-BR": "Android · 2. Teste no Google Play",
+ "ja": "Android · 2. Google Play でテスト"},
 }
 
 # Le frasi che non si traducono: nomi propri, indirizzi, la rosa dei venti.
