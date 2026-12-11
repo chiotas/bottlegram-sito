@@ -362,6 +362,11 @@ background-image:
 .negozi a { line-height: 0; }
 .negozi img { height: 48px; width: auto; }
 .negozi.piccoli img { height: 40px; }
+/* Nella home i badge stanno al centro anche quando vanno a capo (lo spagnolo a
+   390 px), e sotto il timbro storto serve un filo d'aria per arrivare ai 12 px
+   di spazio libero che chiede Apple. */
+.azioni .negozi { justify-content: center; }
+.timbro + .negozi { margin-top: 0.25rem; }
 
 /* L'INTERRUTTORE DELL'APP STORE. Fino al Release della 1.0 la pagina del
    pre-ordine non esiste: il badge dell'App Store e le frasi che lo nominano
@@ -369,8 +374,9 @@ background-image:
    Google Play (`solo-prima`). Il giorno del Release si scambiano i due valori
    di QUESTA riga, e basta (per chi ha questo file in cache cambia entro una
    decina di minuti; per farlo vedere subito si alza anche il `?v=` di
-   styles.css in index.html e in press.html): */
-:root { --prima-del-release: inline; --dopo-il-release: none; }
+   styles.css in index.html e in press.html).
+   Scambiati l'11/12/2026, col pre-ordine aperto sui due negozi. */
+:root { --prima-del-release: none; --dopo-il-release: inline; }
 .solo-prima { display: var(--prima-del-release); }
 .solo-dopo { display: var(--dopo-il-release); }
 .filo {

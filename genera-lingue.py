@@ -2608,13 +2608,23 @@ SITO = {
  "pt-BR": "Faça o pré-registro no Google Play. No iPhone, o mar abre em breve.",
  "ja": "Google Play で事前登録できます。iPhone では、海はもうすぐ開きます。"},
 
-"Pre-order on the App Store, or pre-register on Google Play.": {
- "it": "Preordinalo su App Store, o preregistrati su Google Play.",
- "es": "Resérvalo en el App Store o regístrate previamente en Google Play.",
- "fr": "Précommande-le sur l'App Store, ou préinscris-toi sur Google Play.",
- "de": "Bestell es im App Store vor oder registriere dich vorab bei Google Play.",
- "pt-BR": "Reserve na App Store ou faça o pré-registro no Google Play.",
- "ja": "App Store で予約注文、Google Play で事前登録ができます。"},
+"Out December 15. Pre-order on iPhone, pre-register on Android.": {
+ "it": "Esce il 15 dicembre. Preordinalo su iPhone, preregistrati su Android.",
+ "es": "Sale el 15 de diciembre. Resérvalo en iPhone o regístrate previamente en Android.",
+ "fr": "Sortie le 15 décembre. Précommande-le sur iPhone, ou préinscris-toi sur Android.",
+ "de": "Erscheint am 15. Dezember. Bestell es auf dem iPhone vor oder registriere dich vorab auf Android.",
+ "pt-BR": "Chega em 15 de dezembro. Reserve no iPhone ou faça o pré-registro no Android.",
+ "ja": "12月15日リリース。iPhone では予約注文、Android では事前登録ができます。"},
+
+# L'alt del badge Apple dice quello che c'è scritto nel badge di quella lingua.
+# In tedesco il badge è «Laden im App Store» (vedi lo script dei badge in index.html).
+"Pre-order on the App Store": {
+ "it": "Prenota sull'App Store",
+ "es": "Pedido anticipado en el App Store",
+ "fr": "Précommander sur l'App Store",
+ "de": "Laden im App Store",
+ "pt-BR": "Encomende na App Store",
+ "ja": "App Store で予約注文"},
 
 "Get it on Google Play": {
  "it": "Disponibile su Google Play",
@@ -2668,8 +2678,6 @@ INVARIATE = [",",  # la virgola fra i due soprannomi: punteggiatura, non testo
              # frasi senza traduzione a ogni giro, dove coprivano le vere.
              "iOS", "www.bottlegram.app", "250", "31,125", "1", "2", "3", "4",
              "6–36", "31 MB",
-             # Il badge dell'App Store è per ora in inglese in tutte e sette.
-             "Pre-order on the App Store",
              # I nomi delle spiagge dell'approdo che ruota: endonimi, come
              # nell'app. I LUOGHI invece si traducono (voci qui sopra).
              "Cala Goloritzé", "Reynisfjara", "Anse Source d'Argent",
