@@ -177,13 +177,13 @@ SITO = {
  "pt-BR": "Em algum lugar, alguém que você nunca vai conhecer está escrevendo para você. A correnteza vai levar a garrafa dessa pessoa até a sua areia, e a sua até uma praia que você nunca viu, em seis a trinta e seis horas.",
  "ja": "どこかで、一生会うことのない誰かがあなたに手紙を書いている。潮はその瓶をあなたの砂へ、あなたの瓶をまだ見ぬ浜へ、六時間から三十六時間かけて運んでいく。"},
 
-"Coming to iPhone and Android": {
- "it": "Presto su iPhone e Android",
- "es": "Pronto en iPhone y Android",
- "fr": "Bientôt sur iPhone et Android",
- "de": "Bald für iPhone und Android",
- "pt-BR": "Em breve para iPhone e Android",
- "ja": "iPhone と Android にまもなく登場"},
+"Available now on iPhone and Android": {
+ "it": "Disponibile ora su iPhone e Android",
+ "es": "Ya disponible en iPhone y Android",
+ "fr": "Disponible sur iPhone et Android",
+ "de": "Jetzt für iPhone und Android",
+ "pt-BR": "Já disponível para iPhone e Android",
+ "ja": "iPhone と Android で配信中"},
 
 "Free to write, free to receive": {
  "it": "Gratis scrivere, gratis ricevere",
@@ -200,14 +200,6 @@ SITO = {
  "de": "Die App in Unstad auf den Lofoten, nachts: das Polarlicht und der Vollmond über einem dunklen arktischen Meer, und eine angespülte Flasche im Sand.",
  "pt-BR": "O app em Unstad, nas Lofoten, à noite: a aurora e a lua cheia sobre um mar ártico escuro, e uma garrafa que chegou à areia.",
  "ja": "夜のウンスタッド（ロフォーテン）を映すアプリ。暗い北極の海の上にオーロラと満月、砂には流れ着いた瓶。"},
-
-"The sea opens soon.": {
- "it": "Il mare apre presto.",
- "es": "El mar abre pronto.",
- "fr": "La mer ouvre bientôt.",
- "de": "Das Meer öffnet bald.",
- "pt-BR": "O mar abre em breve.",
- "ja": "海はもうすぐ開きます。"},
 
 "The shipwreck": {
  "it": "Il naufragio", "es": "El naufragio", "fr": "Le naufrage",
@@ -304,13 +296,13 @@ SITO = {
  "ja": "こちらは朝で、風は陸から吹いてくる。名前は明かさないけれど、家の裏にいちじくを三本植えて、そのうち一本が根づいたことは伝えておく。この瓶がどこかに着いたら、そちらの天気を書いて送ってほしい。"},
 
 
-"Write a letter, seal it in a bottle, and the current carries it to a castaway's beach, six to thirty-six hours away. A slow messaging app coming to iPhone and Android.": {
- "it": "Scrivi una lettera, chiudila in una bottiglia, e la corrente la porta sulla spiaggia di un naufrago, fra sei e trentasei ore. Un'app di messaggi lenti, in arrivo su iPhone e Android.",
- "es": "Escribe una carta, ciérrala en una botella, y la corriente la lleva a la playa de un náufrago, entre seis y treinta y seis horas después. Una app de mensajes lentos que llega pronto a iPhone y Android.",
- "fr": "Écris une lettre, glisse-la dans une bouteille, et le courant la porte sur la plage d'un naufragé, entre six et trente-six heures plus tard. Une messagerie lente, bientôt sur iPhone et Android.",
- "de": "Schreib einen Brief, verschließ ihn in einer Flasche, und die Strömung trägt ihn an den Strand eines Schiffbrüchigen, sechs bis sechsunddreißig Stunden entfernt. Eine App für langsame Nachrichten, bald auf iPhone und Android.",
- "pt-BR": "Escreva uma carta, feche-a numa garrafa, e a correnteza a leva até a praia de um náufrago, entre seis e trinta e seis horas depois. Um app de mensagens lentas, em breve no iPhone e no Android.",
- "ja": "手紙を書いて瓶に封をすれば、潮がそれを漂着者の浜へ運ぶ。届くまで六時間から三十六時間。もうすぐ iPhone と Android に登場する、ゆっくり届くメッセージアプリ。"},
+"Write a letter, seal it in a bottle, and the current carries it to a castaway's beach, six to thirty-six hours away. A slow messaging app, free on iPhone and Android.": {
+ "it": "Scrivi una lettera, chiudila in una bottiglia, e la corrente la porta sulla spiaggia di un naufrago, fra sei e trentasei ore. Un'app di messaggi lenti, gratis su iPhone e Android.",
+ "es": "Escribe una carta, ciérrala en una botella, y la corriente la lleva a la playa de un náufrago, entre seis y treinta y seis horas después. Una app de mensajes lentos, gratis en iPhone y Android.",
+ "fr": "Écris une lettre, glisse-la dans une bouteille, et le courant la porte sur la plage d'un naufragé, entre six et trente-six heures plus tard. Une messagerie lente, gratuite sur iPhone et Android.",
+ "de": "Schreib einen Brief, verschließ ihn in einer Flasche, und die Strömung trägt ihn an den Strand eines Schiffbrüchigen, sechs bis sechsunddreißig Stunden entfernt. Eine App für langsame Nachrichten, kostenlos für iPhone und Android.",
+ "pt-BR": "Escreva uma carta, feche-a numa garrafa, e a correnteza a leva até a praia de um náufrago, entre seis e trinta e seis horas depois. Um app de mensagens lentas, grátis no iPhone e no Android.",
+ "ja": "手紙を書いて瓶に封をすれば、潮がそれを漂着者の浜へ運ぶ。届くまで六時間から三十六時間。iPhone と Android で無料の、ゆっくり届くメッセージアプリ。"},
 
 "The sea has no use for hurry. Write to a castaway on a real beach and let the tide take its time.": {
  "it": "Il mare non sa che farsene della fretta. Scrivi a un naufrago su una spiaggia vera e lascia che la marea si prenda il suo tempo.",
@@ -662,13 +654,13 @@ SITO = {
  "pt-BR": "Em um parágrafo",
  "ja": "一段落で"},
 
-"Bottlegram is a slow messaging app for people who will never meet. You write a letter, seal it in a bottle and give it to the current. Six to thirty-six hours later it washes up on one of 250 illustrated beaches, each at its real coordinates, and another castaway finds it. If they write back, you take turns, one letter each. Bottlegram is free and coming soon to iPhone and Android.": {
- "it": "Bottlegram è un'app di messaggi lenti fra persone che non si incontreranno mai. Scrivi una lettera, la chiudi in una bottiglia e la affidi alla corrente. Da sei a trentasei ore dopo approda su una di 250 spiagge illustrate, ognuna alle sue coordinate vere, e un altro naufrago la trova. Se risponde, vi date il turno, una lettera a testa. Bottlegram è gratis e arriva presto su iPhone e Android.",
- "es": "Bottlegram es una app de mensajes lentos entre personas que nunca se conocerán. Escribes una carta, la cierras en una botella y la entregas a la corriente. Entre seis y treinta y seis horas después llega a una de 250 playas ilustradas, cada una en sus coordenadas reales, y otro náufrago la encuentra. Si contesta, os turnáis, una carta cada uno. Bottlegram es gratis y llega pronto a iPhone y Android.",
- "fr": "Bottlegram est une messagerie lente entre des personnes qui ne se rencontreront jamais. Vous écrivez une lettre, vous la scellez dans une bouteille et vous la confiez au courant. Six à trente-six heures plus tard, elle échoue sur l'une de 250 plages illustrées, chacune à ses vraies coordonnées, et un autre naufragé la trouve. S'il répond, vous écrivez chacun à votre tour, une lettre chacun. Bottlegram est gratuit et arrive bientôt sur iPhone et Android.",
- "de": "Bottlegram ist eine App für langsame Nachrichten zwischen Menschen, die sich nie begegnen werden. Sie schreiben einen Brief, verschließen ihn in einer Flasche und übergeben ihn der Strömung. Sechs bis sechsunddreißig Stunden später wird er an einen von 250 illustrierten Stränden gespült, jeder an seinen echten Koordinaten, und ein anderer Schiffbrüchiger findet ihn. Antwortet er, schreiben Sie abwechselnd, ein Brief nach dem anderen. Bottlegram ist kostenlos und kommt bald auf iPhone und Android.",
- "pt-BR": "Bottlegram é um app de mensagens lentas entre pessoas que nunca vão se conhecer. Você escreve uma carta, fecha numa garrafa e entrega à correnteza. De seis a trinta e seis horas depois ela chega a uma de 250 praias ilustradas, cada uma nas suas coordenadas reais, e outro náufrago a encontra. Se ele responder, vocês se revezam, uma carta de cada vez. Bottlegram é grátis e chega em breve ao iPhone e ao Android.",
- "ja": "Bottlegram は、一生会うことのない人どうしの、ゆっくり届くメッセージアプリです。手紙を書き、瓶に封じ、潮に託します。六時間から三十六時間後、それは実在の座標にある 250 のイラストで描かれた浜のどれかに流れ着き、別の漂着者が見つけます。返事が来れば、一通ずつ交互に書いていきます。Bottlegram は無料で、まもなく iPhone と Android に登場します。"},
+"Bottlegram is a slow messaging app for people who will never meet. You write a letter, seal it in a bottle and give it to the current. Six to thirty-six hours later it washes up on one of 250 illustrated beaches, each at its real coordinates, and another castaway finds it. If they write back, you take turns, one letter each. Bottlegram is free on iPhone and Android.": {
+ "it": "Bottlegram è un'app di messaggi lenti fra persone che non si incontreranno mai. Scrivi una lettera, la chiudi in una bottiglia e la affidi alla corrente. Da sei a trentasei ore dopo approda su una di 250 spiagge illustrate, ognuna alle sue coordinate vere, e un altro naufrago la trova. Se risponde, vi date il turno, una lettera a testa. Bottlegram è gratis su iPhone e Android.",
+ "es": "Bottlegram es una app de mensajes lentos entre personas que nunca se conocerán. Escribes una carta, la cierras en una botella y la entregas a la corriente. Entre seis y treinta y seis horas después llega a una de 250 playas ilustradas, cada una en sus coordenadas reales, y otro náufrago la encuentra. Si contesta, os turnáis, una carta cada uno. Bottlegram es gratis en iPhone y Android.",
+ "fr": "Bottlegram est une messagerie lente entre des personnes qui ne se rencontreront jamais. Vous écrivez une lettre, vous la scellez dans une bouteille et vous la confiez au courant. Six à trente-six heures plus tard, elle échoue sur l'une de 250 plages illustrées, chacune à ses vraies coordonnées, et un autre naufragé la trouve. S'il répond, vous écrivez chacun à votre tour, une lettre chacun. Bottlegram est gratuit sur iPhone et Android.",
+ "de": "Bottlegram ist eine App für langsame Nachrichten zwischen Menschen, die sich nie begegnen werden. Sie schreiben einen Brief, verschließen ihn in einer Flasche und übergeben ihn der Strömung. Sechs bis sechsunddreißig Stunden später wird er an einen von 250 illustrierten Stränden gespült, jeder an seinen echten Koordinaten, und ein anderer Schiffbrüchiger findet ihn. Antwortet er, schreiben Sie abwechselnd, ein Brief nach dem anderen. Bottlegram ist kostenlos für iPhone und Android.",
+ "pt-BR": "Bottlegram é um app de mensagens lentas entre pessoas que nunca vão se conhecer. Você escreve uma carta, fecha numa garrafa e entrega à correnteza. De seis a trinta e seis horas depois ela chega a uma de 250 praias ilustradas, cada uma nas suas coordenadas reais, e outro náufrago a encontra. Se ele responder, vocês se revezam, uma carta de cada vez. Bottlegram é grátis no iPhone e no Android.",
+ "ja": "Bottlegram は、一生会うことのない人どうしの、ゆっくり届くメッセージアプリです。手紙を書き、瓶に封じ、潮に託します。六時間から三十六時間後、それは実在の座標にある 250 のイラストで描かれた浜のどれかに流れ着き、別の漂着者が見つけます。返事が来れば、一通ずつ交互に書いていきます。Bottlegram は iPhone と Android で無料で使えます。"},
 
 "The story": {
  "it": "La storia",
@@ -890,13 +882,13 @@ SITO = {
  "it": "iOS e Android", "es": "iOS y Android", "fr": "iOS et Android",
  "de": "iOS und Android", "pt-BR": "iOS e Android", "ja": "iOS・Android"},
 
-"Coming soon": {
- "it": "Prossimamente",
- "es": "Próximamente",
- "fr": "Bientôt",
- "de": "Demnächst",
- "pt-BR": "Em breve",
- "ja": "近日公開"},
+"December 14, 2026 in Asia-Pacific, December 15 everywhere else": {
+ "it": "14 dicembre 2026 in Asia-Pacifico, 15 dicembre nel resto del mondo",
+ "es": "14 de diciembre de 2026 en Asia-Pacífico, 15 de diciembre en el resto del mundo",
+ "fr": "14 décembre 2026 en Asie-Pacifique, 15 décembre dans le reste du monde",
+ "de": "14. Dezember 2026 im asiatisch-pazifischen Raum, 15. Dezember im Rest der Welt",
+ "pt-BR": "14 de dezembro de 2026 na Ásia-Pacífico, 15 de dezembro no resto do mundo",
+ "ja": "2026年12月14日（アジア太平洋）、その他の地域は12月15日"},
 
 "Free, with optional purchases": {
  "it": "Gratis, con acquisti facoltativi",
@@ -1002,29 +994,13 @@ SITO = {
  "pt-BR": "25 segundos",
  "ja": "25秒"},
 
-"Try it before it opens": {
- "it": "Provala prima che apra",
- "es": "Pruébala antes de que abra",
- "fr": "Essayez-la avant l'ouverture",
- "de": "Probieren Sie es aus, bevor es losgeht",
- "pt-BR": "Experimente antes de abrir",
- "ja": "公開前に試す"},
-
-"The sea is open to the press, before everyone else. On iPhone, Bottlegram installs through TestFlight. On Android, join the press group first, then become a tester on Google Play. Either way, you start with a beach of your own.": {
- "it": "Il mare è aperto alla stampa, prima di tutti gli altri. Su iPhone, Bottlegram si installa con TestFlight. Su Android, entra prima nel gruppo della stampa, poi diventa tester su Google Play. In tutti e due i casi cominci con una spiaggia tua.",
- "es": "El mar está abierto a la prensa, antes que al resto. En iPhone, Bottlegram se instala con TestFlight. En Android, únete primero al grupo de prensa y luego hazte tester en Google Play. En los dos casos empiezas con una playa propia.",
- "fr": "La mer est ouverte à la presse, avant tout le monde. Sur iPhone, Bottlegram s'installe avec TestFlight. Sur Android, rejoignez d'abord le groupe presse, puis devenez testeur sur Google Play. Dans les deux cas, vous commencez avec une plage à vous.",
- "de": "Das Meer ist für die Presse geöffnet, vor allen anderen. Auf dem iPhone installieren Sie Bottlegram über TestFlight. Auf Android treten Sie zuerst der Pressegruppe bei und werden dann Tester bei Google Play. In beiden Fällen beginnen Sie mit einem eigenen Strand.",
- "pt-BR": "O mar está aberto para a imprensa, antes de todo mundo. No iPhone, o Bottlegram se instala pelo TestFlight. No Android, entre primeiro no grupo da imprensa e depois vire testador no Google Play. Nos dois casos, você começa com uma praia sua.",
- "ja": "海は、ほかのみなさんより早く、プレスに開いています。iPhone では TestFlight からインストールできます。Android では、まずプレス用のグループに参加し、そのあと Google Play でテスターになってください。どちらの場合も、あなた専用の浜から始まります。"},
-
-"For an interview, a question, or a link that will not open, this address reaches Francesco directly:": {
- "it": "Per un'intervista, una domanda, o un link che non si apre, questo indirizzo arriva direttamente a Francesco:",
- "es": "Para una entrevista, una pregunta o un enlace que no se abre, esta dirección llega directamente a Francesco:",
- "fr": "Pour une interview, une question, ou un lien qui ne s'ouvre pas, cette adresse joint directement Francesco :",
- "de": "Für ein Interview, eine Frage oder einen Link, der sich nicht öffnet, erreicht diese Adresse Francesco direkt:",
- "pt-BR": "Para uma entrevista, uma pergunta ou um link que não abre, este endereço chega diretamente ao Francesco:",
- "ja": "取材のご依頼、ご質問、リンクが開かないときは、こちらのアドレスがフランチェスコ本人に直接届きます："},
+"For an interview or a question, this address reaches Francesco directly:": {
+ "it": "Per un'intervista o una domanda, questo indirizzo arriva direttamente a Francesco:",
+ "es": "Para una entrevista o una pregunta, esta dirección llega directamente a Francesco:",
+ "fr": "Pour une interview ou une question, cette adresse joint directement Francesco :",
+ "de": "Für ein Interview oder eine Frage erreicht diese Adresse Francesco direkt:",
+ "pt-BR": "Para uma entrevista ou uma pergunta, este endereço chega diretamente ao Francesco:",
+ "ja": "取材のご依頼やご質問は、こちらのアドレスがフランチェスコ本人に直接届きます："},
 
 "The beach": {
  "it": "La spiaggia",
@@ -1753,14 +1729,6 @@ SITO = {
  "pt-BR": "Situação",
  "ja": "状況"},
 
-"Coming soon on iPhone and Android": {
- "it": "In arrivo su iPhone e Android",
- "es": "Muy pronto en iPhone y Android",
- "fr": "Bientôt sur iPhone et Android",
- "de": "Bald auf iPhone und Android",
- "pt-BR": "Em breve no iPhone e no Android",
- "ja": "まもなく iPhone と Android で"},
-
 "Free, with optional purchases in the Wreck Emporium": {
  "it": "Gratis, con acquisti facoltativi nell'Emporio del Relitto",
  "es": "Gratis, con compras opcionales en el Emporio del Naufragio",
@@ -1817,13 +1785,13 @@ SITO = {
  "pt-BR": "Sobre o Bottlegram",
  "ja": "Bottlegram について"},
 
-"Bottlegram is a slow messaging app made by Francesco Gola, an Italian seascape photographer. Each castaway writes a letter, seals it in a bottle, and the current carries it to another castaway's beach somewhere in the world, six to thirty-six hours later. The sea has 250 illustrated beaches at real coordinates, joined by 31,125 routes measured around real coastlines. Bottlegram is free, with optional purchases in the Wreck Emporium, and is coming soon to iPhone and Android.": {
- "it": "Bottlegram è un'app di messaggi lenti creata da Francesco Gola, fotografo italiano di paesaggio marino. Ogni naufrago scrive una lettera, la chiude in una bottiglia, e la corrente la porta sulla spiaggia di un altro naufrago da qualche parte nel mondo, da sei a trentasei ore dopo. Il mare ha 250 spiagge illustrate alle loro coordinate vere, unite da 31.125 rotte misurate attorno alle coste vere. Bottlegram è gratis, con acquisti facoltativi nell'Emporio del Relitto, e arriva presto su iPhone e Android.",
- "es": "Bottlegram es una app de mensajes lentos creada por Francesco Gola, fotógrafo italiano de paisaje marino. Cada náufrago escribe una carta, la cierra en una botella, y la corriente la lleva a la playa de otro náufrago en algún lugar del mundo, entre seis y treinta y seis horas después. El mar tiene 250 playas ilustradas en sus coordenadas reales, unidas por 31.125 rutas medidas alrededor de las costas reales. Bottlegram es gratis, con compras opcionales en el Emporio del Naufragio, y llega pronto a iPhone y Android.",
- "fr": "Bottlegram est une messagerie lente créée par Francesco Gola, photographe italien de paysages marins. Chaque naufragé écrit une lettre, la scelle dans une bouteille, et le courant la porte sur la plage d'un autre naufragé, quelque part dans le monde, six à trente-six heures plus tard. La mer compte 250 plages illustrées à leurs vraies coordonnées, reliées par 31 125 routes mesurées autour des vraies côtes. Bottlegram est gratuit, avec des achats facultatifs dans l'Emporium de l'Épave, et arrive bientôt sur iPhone et Android.",
- "de": "Bottlegram ist eine App für langsame Nachrichten von Francesco Gola, einem italienischen Seelandschaftsfotografen. Jeder Schiffbrüchige schreibt einen Brief, verschließt ihn in einer Flasche, und die Strömung trägt ihn sechs bis sechsunddreißig Stunden später an den Strand eines anderen Schiffbrüchigen, irgendwo auf der Welt. Das Meer hat 250 illustrierte Strände an ihren echten Koordinaten, verbunden durch 31.125 Routen, die entlang der echten Küsten gemessen sind. Bottlegram ist kostenlos, mit optionalen Käufen im Kontor des Wracks, und kommt bald auf iPhone und Android.",
- "pt-BR": "Bottlegram é um app de mensagens lentas criado por Francesco Gola, fotógrafo italiano de paisagem marinha. Cada náufrago escreve uma carta, fecha numa garrafa, e a correnteza a leva até a praia de outro náufrago em algum lugar do mundo, de seis a trinta e seis horas depois. O mar tem 250 praias ilustradas nas suas coordenadas reais, ligadas por 31.125 rotas medidas ao redor das costas reais. Bottlegram é grátis, com compras opcionais no Empório do Naufrágio, e chega em breve ao iPhone e ao Android.",
- "ja": "Bottlegram は、イタリアの海景写真家フランチェスコ・ゴーラが作った、ゆっくり届くメッセージアプリです。漂着者はそれぞれ手紙を書いて瓶に封じ、潮がそれを六時間から三十六時間かけて、世界のどこかにいる別の漂着者の浜へ運びます。海には実在の座標にある 250 のイラストで描かれた浜があり、実際の海岸線に沿って測った 31,125 の航路で結ばれています。Bottlegram は無料で、難破商館での購入は任意です。まもなく iPhone と Android に登場します。"},
+"Bottlegram is a slow messaging app made by Francesco Gola, an Italian seascape photographer. Each castaway writes a letter, seals it in a bottle, and the current carries it to another castaway's beach somewhere in the world, six to thirty-six hours later. The sea has 250 illustrated beaches at real coordinates, joined by 31,125 routes measured around real coastlines. Bottlegram is free, with optional purchases in the Wreck Emporium, and is available on iPhone and Android.": {
+ "it": "Bottlegram è un'app di messaggi lenti creata da Francesco Gola, fotografo italiano di paesaggio marino. Ogni naufrago scrive una lettera, la chiude in una bottiglia, e la corrente la porta sulla spiaggia di un altro naufrago da qualche parte nel mondo, da sei a trentasei ore dopo. Il mare ha 250 spiagge illustrate alle loro coordinate vere, unite da 31.125 rotte misurate attorno alle coste vere. Bottlegram è gratis, con acquisti facoltativi nell'Emporio del Relitto, ed è disponibile su iPhone e Android.",
+ "es": "Bottlegram es una app de mensajes lentos creada por Francesco Gola, fotógrafo italiano de paisaje marino. Cada náufrago escribe una carta, la cierra en una botella, y la corriente la lleva a la playa de otro náufrago en algún lugar del mundo, entre seis y treinta y seis horas después. El mar tiene 250 playas ilustradas en sus coordenadas reales, unidas por 31.125 rutas medidas alrededor de las costas reales. Bottlegram es gratis, con compras opcionales en el Emporio del Naufragio, y está disponible en iPhone y Android.",
+ "fr": "Bottlegram est une messagerie lente créée par Francesco Gola, photographe italien de paysages marins. Chaque naufragé écrit une lettre, la scelle dans une bouteille, et le courant la porte sur la plage d'un autre naufragé, quelque part dans le monde, six à trente-six heures plus tard. La mer compte 250 plages illustrées à leurs vraies coordonnées, reliées par 31 125 routes mesurées autour des vraies côtes. Bottlegram est gratuit, avec des achats facultatifs dans l'Emporium de l'Épave, et il est disponible sur iPhone et Android.",
+ "de": "Bottlegram ist eine App für langsame Nachrichten von Francesco Gola, einem italienischen Seelandschaftsfotografen. Jeder Schiffbrüchige schreibt einen Brief, verschließt ihn in einer Flasche, und die Strömung trägt ihn sechs bis sechsunddreißig Stunden später an den Strand eines anderen Schiffbrüchigen, irgendwo auf der Welt. Das Meer hat 250 illustrierte Strände an ihren echten Koordinaten, verbunden durch 31.125 Routen, die entlang der echten Küsten gemessen sind. Bottlegram ist kostenlos, mit optionalen Käufen im Kontor des Wracks, und ist für iPhone und Android erhältlich.",
+ "pt-BR": "Bottlegram é um app de mensagens lentas criado por Francesco Gola, fotógrafo italiano de paisagem marinha. Cada náufrago escreve uma carta, fecha numa garrafa, e a correnteza a leva até a praia de outro náufrago em algum lugar do mundo, de seis a trinta e seis horas depois. O mar tem 250 praias ilustradas nas suas coordenadas reais, ligadas por 31.125 rotas medidas ao redor das costas reais. Bottlegram é grátis, com compras opcionais no Empório do Naufrágio, e está disponível no iPhone e no Android.",
+ "ja": "Bottlegram は、イタリアの海景写真家フランチェスコ・ゴーラが作った、ゆっくり届くメッセージアプリです。漂着者はそれぞれ手紙を書いて瓶に封じ、潮がそれを六時間から三十六時間かけて、世界のどこかにいる別の漂着者の浜へ運びます。海には実在の座標にある 250 のイラストで描かれた浜があり、実際の海岸線に沿って測った 31,125 の航路で結ばれています。Bottlegram は無料で、難破商館での購入は任意です。iPhone と Android で配信中です。"},
 
 "About Francesco Gola": {
  "it": "Francesco Gola, in breve",
@@ -2600,31 +2568,15 @@ SITO = {
  "pt-BR": "Duas praias no app, com garrafas na areia: Unstad, nas Lofoten, à noite, e Matira Beach, em Bora Bora, de dia.",
  "ja": "アプリの中の二つの浜と、砂の上の瓶。夜のロフォーテンのウンスタッドと、昼のボラボラ島のマティラ・ビーチ。"},
 
-"Pre-register on Google Play. On iPhone, the sea opens soon.": {
- "it": "Preregistrati su Google Play. Su iPhone il mare apre presto.",
- "es": "Regístrate previamente en Google Play. En iPhone, el mar abre pronto.",
- "fr": "Préinscris-toi sur Google Play. Sur iPhone, la mer ouvre bientôt.",
- "de": "Registriere dich vorab bei Google Play. Auf dem iPhone öffnet das Meer bald.",
- "pt-BR": "Faça o pré-registro no Google Play. No iPhone, o mar abre em breve.",
- "ja": "Google Play で事前登録できます。iPhone では、海はもうすぐ開きます。"},
-
-"Out December 15. Pre-order on iPhone, pre-register on Android.": {
- "it": "Esce il 15 dicembre. Preordinalo su iPhone, preregistrati su Android.",
- "es": "Sale el 15 de diciembre. Resérvalo en iPhone o regístrate previamente en Android.",
- "fr": "Sortie le 15 décembre. Précommande-le sur iPhone, ou préinscris-toi sur Android.",
- "de": "Erscheint am 15. Dezember. Bestell es auf dem iPhone vor oder registriere dich vorab auf Android.",
- "pt-BR": "Chega em 15 de dezembro. Reserve no iPhone ou faça o pré-registro no Android.",
- "ja": "12月15日リリース。iPhone では予約注文、Android では事前登録ができます。"},
-
 # L'alt del badge Apple dice quello che c'è scritto nel badge di quella lingua.
 # In tedesco il badge è «Laden im App Store» (vedi lo script dei badge in index.html).
-"Pre-order on the App Store": {
- "it": "Prenota sull'App Store",
- "es": "Pedido anticipado en el App Store",
- "fr": "Précommander sur l'App Store",
+"Download on the App Store": {
+ "it": "Scarica su App Store",
+ "es": "Consíguelo en el App Store",
+ "fr": "Télécharger dans l'App Store",
  "de": "Laden im App Store",
- "pt-BR": "Encomende na App Store",
- "ja": "App Store で予約注文"},
+ "pt-BR": "Baixar na App Store",
+ "ja": "App Storeからダウンロード"},
 
 "Get it on Google Play": {
  "it": "Disponibile su Google Play",
@@ -2634,37 +2586,6 @@ SITO = {
  "pt-BR": "Disponível no Google Play",
  "ja": "Google Play で手に入れよう"},
 
-"The press preview is open · try it on iPhone and Android": {
- "it": "L'anteprima per la stampa è aperta · provala su iPhone e Android",
- "es": "El avance para la prensa está abierto · pruébala en iPhone y Android",
- "fr": "L'avant-première presse est ouverte · essayez-la sur iPhone et Android",
- "de": "Die Presse-Vorschau ist geöffnet · probieren Sie es auf iPhone und Android aus",
- "pt-BR": "A prévia para a imprensa está aberta · experimente no iPhone e no Android",
- "ja": "プレス向け先行公開が始まりました · iPhone と Android で試せます"},
-
-"TestFlight for iPhone": {
- "it": "TestFlight per iPhone",
- "es": "TestFlight para iPhone",
- "fr": "TestFlight pour iPhone",
- "de": "TestFlight für das iPhone",
- "pt-BR": "TestFlight para iPhone",
- "ja": "iPhone 用 TestFlight"},
-
-"Android · 1. Join the press group": {
- "it": "Android · 1. Entra nel gruppo della stampa",
- "es": "Android · 1. Únete al grupo de prensa",
- "fr": "Android · 1. Rejoindre le groupe presse",
- "de": "Android · 1. Der Pressegruppe beitreten",
- "pt-BR": "Android · 1. Entre no grupo da imprensa",
- "ja": "Android · 1. プレス用グループに参加"},
-
-"Android · 2. Test on Google Play": {
- "it": "Android · 2. Prova su Google Play",
- "es": "Android · 2. Prueba en Google Play",
- "fr": "Android · 2. Tester sur Google Play",
- "de": "Android · 2. Auf Google Play testen",
- "pt-BR": "Android · 2. Teste no Google Play",
- "ja": "Android · 2. Google Play でテスト"},
 }
 
 # Le frasi che non si traducono: nomi propri, indirizzi, la rosa dei venti.

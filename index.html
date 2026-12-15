@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bottlegram — a slow messaging app</title>
-<meta name="description" content="Write a letter, seal it in a bottle, and the current carries it to a castaway's beach, six to thirty-six hours away. A slow messaging app coming to iPhone and Android.">
+<meta name="description" content="Write a letter, seal it in a bottle, and the current carries it to a castaway's beach, six to thirty-six hours away. A slow messaging app, free on iPhone and Android.">
 <meta name="theme-color" content="#0A0F2E">
 <link rel="icon" href="assets/icona.png" sizes="any">
 <link rel="apple-touch-icon" href="assets/icona.png">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bottlegram — a slow messaging app">
@@ -50,14 +50,13 @@
       <p class="voce-mare">The sea has no use for hurry.</p>
       <p class="eroe-corpo">Somewhere out there, someone you will never meet is writing to you. The current will carry their bottle to your sand, and yours to a beach you have never seen, in six to thirty-six hours.</p>
       <div class="azioni">
-        <p class="timbro"><span class="cera" data-sigillo="bottle" data-tinta="0.015" aria-hidden="true"></span>Coming to iPhone and&nbsp;Android</p>
+        <p class="timbro"><span class="cera" data-sigillo="bottle" data-tinta="0.015" aria-hidden="true"></span>Available now on iPhone and&nbsp;Android</p>
         <p class="garanzie">Free to write, free to receive</p>
-        <!-- I negozi. L'App Store è acceso dall'11/12, col pre-ordine: vedi l'interruttore in styles.css. -->
+        <!-- I negozi: l'app è uscita il 14-15/12/2026 su tutti e due. -->
         <div class="negozi">
-          <a class="solo-dopo" href="https://apps.apple.com/app/apple-store/id6804406606?pt=129300698&amp;ct=sito&amp;mt=8"><img class="badge-apple" src="assets/badge/app-store-en.svg" width="141" height="48" alt="Pre-order on the App Store"></a>
+          <a href="https://apps.apple.com/app/apple-store/id6804406606?pt=129300698&amp;ct=sito&amp;mt=8"><img class="badge-apple" src="assets/badge/app-store-en.svg" width="144" height="48" alt="Download on the App Store"></a>
           <a href="https://play.google.com/store/apps/details?id=com.bulbmode.bottlegram&amp;referrer=utm_source%3Dsito"><img class="badge-google" src="assets/badge/google-play-en.png" width="161" height="48" alt="Get it on Google Play"></a>
         </div>
-        <p class="sottovoce"><span class="solo-prima">Pre-register on Google Play. On iPhone, the sea opens soon.</span><span class="solo-dopo">Out December 15. Pre-order on iPhone, pre-register on Android.</span></p>
       </div>
     </div>
 
@@ -660,12 +659,11 @@
     <h2 class="affiora">The tide is already on its way.</h2>
     <p class="guida affiora">On a shore you have never seen, a castaway is pushing the cork into a bottle right now. The sea will decide whose sand it touches next. Maybe yours.</p>
     <div class="azioni affiora">
-      <p class="timbro"><span class="cera" data-sigillo="bottle" data-tinta="0.015" aria-hidden="true"></span>Coming to iPhone and&nbsp;Android</p>
+      <p class="timbro"><span class="cera" data-sigillo="bottle" data-tinta="0.015" aria-hidden="true"></span>Available now on iPhone and&nbsp;Android</p>
       <div class="negozi">
-        <a class="solo-dopo" href="https://apps.apple.com/app/apple-store/id6804406606?pt=129300698&amp;ct=sito&amp;mt=8"><img class="badge-apple" src="assets/badge/app-store-en.svg" width="141" height="48" alt="Pre-order on the App Store"></a>
+        <a href="https://apps.apple.com/app/apple-store/id6804406606?pt=129300698&amp;ct=sito&amp;mt=8"><img class="badge-apple" src="assets/badge/app-store-en.svg" width="144" height="48" alt="Download on the App Store"></a>
         <a href="https://play.google.com/store/apps/details?id=com.bulbmode.bottlegram&amp;referrer=utm_source%3Dsito"><img class="badge-google" src="assets/badge/google-play-en.png" width="161" height="48" alt="Get it on Google Play"></a>
       </div>
-      <p class="sottovoce"><span class="solo-prima">Pre-register on Google Play. On iPhone, the sea opens soon.</span><span class="solo-dopo">Out December 15. Pre-order on iPhone, pre-register on Android.</span></p>
     </div>
   </div>
 </section>
@@ -694,14 +692,14 @@
      sono passati al tu, ma chi aveva `lingue.js` in cache continuava a leggere
      il Lei — Francesco l'ha visto coi suoi occhi la notte stessa. A ogni
      cambio di frasi si alza il numero, e la cache vecchia muore lì. -->
-<script src="lingue.js?v=22"></script>
+<script src="lingue.js?v=23"></script>
 <script src="lingua.js?v=14"></script>
 
 <!-- I badge dei negozi hanno la scritta dentro: un file per lingua, come li
      danno Google e Apple (quelli Apple dallo zip «Download Badges» di
-     toolbox.marketingtools.apple.com). In tedesco Apple non ha il pre-ordine
-     nero (nello zip c'è un .DS_Store al suo posto), e il bianco accanto a
-     Google Play non si può usare: lì c'è «Laden im App Store». -->
+     toolbox.marketingtools.apple.com). I file Apple sono i «Download on the App
+     Store» neri, scaricati il 15/12/2026 dall'API di quel sito
+     (api/v2/badges/download-on-the-app-store/black/<lingua>). -->
 <script>
 (() => {
   const sel = document.getElementById('scegli-lingua');
