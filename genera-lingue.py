@@ -1614,13 +1614,13 @@ SITO = {
  "pt-BR": "Abandonar o mar",
  "ja": "海を去る"},
 
-"You can delete your account from inside the app, in the Wreck Emporium. It is immediate: your account, your letters, your correspondences, your blocks and what you wrote to us leave the sea, including your letters on the sands of those who received them. Reports you made about someone else's letter stay, with nothing that links them to you. A new launch of the app is a new castaway.": {
- "it": "Puoi cancellare il tuo account dall'app, nell'Emporio del Relitto. È immediato: il tuo account, le tue lettere, i tuoi carteggi, i tuoi blocchi e quello che ci hai scritto lasciano il mare, comprese le tue lettere sulle spiagge di chi le ha ricevute. Le segnalazioni che hai fatto sulla lettera di qualcun altro restano, senza niente che le leghi a te. Un nuovo avvio dell'app è un nuovo naufrago.",
- "es": "Puedes borrar tu cuenta desde la app, en el Emporio del Naufragio. Es inmediato: tu cuenta, tus cartas, tus correspondencias, tus bloqueos y lo que nos escribiste dejan el mar, incluidas tus cartas en las playas de quienes las recibieron. Las denuncias que hiciste sobre la carta de otra persona se quedan, sin nada que las ligue a ti. Abrir de nuevo la app es un náufrago nuevo.",
- "fr": "Tu peux supprimer ton compte depuis l'app, dans l'Emporium de l'Épave. C'est immédiat : ton compte, tes lettres, tes correspondances, tes blocages et ce que tu nous as écrit quittent la mer, y compris tes lettres sur les plages de ceux qui les ont reçues. Les signalements que tu as faits sur la lettre de quelqu'un d'autre restent, sans rien qui les relie à toi. Un nouveau lancement de l'app, c'est un nouveau naufragé.",
- "de": "Du kannst dein Konto in der App löschen, im Kontor des Wracks. Es geht sofort: dein Konto, deine Briefe, deine Briefwechsel, deine Blockierungen und was du uns geschrieben hast, verlassen das Meer, auch deine Briefe an den Stränden derer, die sie bekommen haben. Meldungen, die du über den Brief eines anderen gemacht hast, bleiben, ohne etwas, das sie mit dir verbindet. Ein neuer Start der App ist ein neuer Schiffbrüchiger.",
- "pt-BR": "Você pode apagar sua conta pelo app, no Empório do Naufrágio. É imediato: sua conta, suas cartas, suas correspondências, seus bloqueios e o que você nos escreveu deixam o mar, inclusive suas cartas nas praias de quem as recebeu. As denúncias que você fez sobre a carta de outra pessoa ficam, sem nada que as ligue a você. Abrir o app de novo é um náufrago novo.",
- "ja": "アカウントはアプリの中、難破商館から削除できます。すぐに行われます。アカウント、手紙、文通、ブロック、そして私たちへのたよりが海から消え、相手の浜に届いたあなたの手紙も消えます。ほかの人の手紙についてあなたがした報告は残りますが、あなたと結びつくものは何も残りません。もう一度アプリを開けば、新しい漂流者です。"},
+"You can delete your account from inside the app, in the Wreck Emporium. It is immediate: your account, your letters, your blocks and what you wrote to us leave the sea, including your letters on the sands of those who received them. The people you were writing with keep the letters they wrote to you, and will read that you have left the beach. Reports you made about someone else's letter stay, with nothing that links them to you. A new launch of the app is a new castaway.": {
+ "it": "Puoi cancellare il tuo account dall'app, nell'Emporio del Relitto. È immediato: il tuo account, le tue lettere, i tuoi blocchi e quello che ci hai scritto lasciano il mare, comprese le tue lettere sulle spiagge di chi le ha ricevute. Chi ti scriveva conserva le lettere che ti aveva scritto, e leggerà che hai lasciato la spiaggia. Le segnalazioni che hai fatto sulla lettera di qualcun altro restano, senza niente che le leghi a te. Un nuovo avvio dell'app è un nuovo naufrago.",
+ "es": "Puedes borrar tu cuenta desde la app, en el Emporio del Naufragio. Es inmediato: tu cuenta, tus cartas, tus bloqueos y lo que nos escribiste dejan el mar, incluidas tus cartas en las playas de quienes las recibieron. Quien te escribía conserva las cartas que te había escrito, y leerá que dejaste la playa. Las denuncias que hiciste sobre la carta de otra persona se quedan, sin nada que las ligue a ti. Abrir de nuevo la app es un náufrago nuevo.",
+ "fr": "Tu peux supprimer ton compte depuis l'app, dans l'Emporium de l'Épave. C'est immédiat : ton compte, tes lettres, tes blocages et ce que tu nous as écrit quittent la mer, y compris tes lettres sur les plages de ceux qui les ont reçues. Ceux qui t'écrivaient gardent les lettres qu'ils t'avaient écrites, et liront que tu as quitté la plage. Les signalements que tu as faits sur la lettre de quelqu'un d'autre restent, sans rien qui les relie à toi. Un nouveau lancement de l'app, c'est un nouveau naufragé.",
+ "de": "Du kannst dein Konto in der App löschen, im Kontor des Wracks. Es geht sofort: dein Konto, deine Briefe, deine Blockierungen und was du uns geschrieben hast, verlassen das Meer, auch deine Briefe an den Stränden derer, die sie bekommen haben. Wer dir geschrieben hat, behält die Briefe, die er dir geschrieben hat, und wird lesen, dass du den Strand verlassen hast. Meldungen, die du über den Brief eines anderen gemacht hast, bleiben, ohne etwas, das sie mit dir verbindet. Ein neuer Start der App ist ein neuer Schiffbrüchiger.",
+ "pt-BR": "Você pode apagar sua conta pelo app, no Empório do Naufrágio. É imediato: sua conta, suas cartas, seus bloqueios e o que você nos escreveu deixam o mar, inclusive suas cartas nas praias de quem as recebeu. Quem escrevia para você fica com as cartas que te escreveu, e vai ler que você deixou a praia. As denúncias que você fez sobre a carta de outra pessoa ficam, sem nada que as ligue a você. Abrir o app de novo é um náufrago novo.",
+ "ja": "アカウントはアプリの中、難破商館から削除できます。すぐに行われます。アカウント、手紙、ブロック、そして私たちへのたよりが海から消え、相手の浜に届いたあなたの手紙も消えます。あなたに手紙を書いていた人は、自分が書いた手紙をそのまま持ち続け、あなたが浜を去ったという知らせを読みます。ほかの人の手紙についてあなたがした報告は残りますが、あなたと結びつくものは何も残りません。もう一度アプリを開けば、新しい漂流者です。"},
 
 "Deleting the app without leaving the sea removes the app from your phone, but your beach waits for you in the sea until you return or leave it properly. On an iPhone, the key to it stays in your iCloud Keychain, so installing Bottlegram again brings you back to the same beach.": {
  "it": "Cancellare l'app senza abbandonare il mare la toglie dal telefono, ma la tua spiaggia ti aspetta nel mare finché non torni o non te ne vai come si deve. Su iPhone la chiave resta nel tuo Portachiavi iCloud, quindi se reinstalli Bottlegram ti risvegli sulla stessa spiaggia.",
@@ -2383,21 +2383,21 @@ SITO = {
  "pt-BR": "sua conta anônima, sua praia e seu idioma;",
  "ja": "匿名のアカウント、あなたの浜、あなたの言語"},
 
-"every letter you wrote and every letter you received, including your letters on the beaches of those who received them;": {
- "it": "ogni lettera che hai scritto e ogni lettera che hai ricevuto, comprese le tue lettere sulle spiagge di chi le ha ricevute;",
- "es": "cada carta que escribiste y cada carta que recibiste, incluidas tus cartas en las playas de quienes las recibieron;",
- "fr": "chaque lettre que tu as écrite et chaque lettre que tu as reçue, y compris tes lettres sur les plages de ceux qui les ont reçues ;",
- "de": "jeder Brief, den du geschrieben, und jeder, den du bekommen hast, auch deine Briefe an den Stränden derer, die sie bekommen haben;",
- "pt-BR": "cada carta que você escreveu e cada carta que recebeu, inclusive suas cartas nas praias de quem as recebeu;",
- "ja": "あなたが書いたすべての手紙と受け取ったすべての手紙。相手の浜に届いたあなたの手紙も含みます"},
+"every letter you wrote, including your letters on the beaches of those who received them;": {
+ "it": "ogni lettera che hai scritto, comprese le tue lettere sulle spiagge di chi le ha ricevute;",
+ "es": "cada carta que escribiste, incluidas tus cartas en las playas de quienes las recibieron;",
+ "fr": "chaque lettre que tu as écrite, y compris tes lettres sur les plages de ceux qui les ont reçues ;",
+ "de": "jeder Brief, den du geschrieben hast, auch deine Briefe an den Stränden derer, die sie bekommen haben;",
+ "pt-BR": "cada carta que você escreveu, inclusive suas cartas nas praias de quem as recebeu;",
+ "ja": "あなたが書いたすべての手紙。相手の浜に届いたあなたの手紙も含みます"},
 
-"your correspondences and the people you blocked;": {
- "it": "i tuoi carteggi e le persone che hai bloccato;",
- "es": "tus correspondencias y las personas que bloqueaste;",
- "fr": "tes correspondances et les personnes que tu as bloquées ;",
- "de": "deine Briefwechsel und die Menschen, die du blockiert hast;",
- "pt-BR": "suas correspondências e as pessoas que você bloqueou;",
- "ja": "文通と、あなたがブロックした相手"},
+"the people you blocked;": {
+ "it": "le persone che hai bloccato;",
+ "es": "las personas que bloqueaste;",
+ "fr": "les personnes que tu as bloquées ;",
+ "de": "die Menschen, die du blockiert hast;",
+ "pt-BR": "as pessoas que você bloqueou;",
+ "ja": "あなたがブロックした相手"},
 
 "reports made about your letters, together with the copy of the letter they hold;": {
  "it": "le segnalazioni fatte sulle tue lettere, insieme alla copia della lettera che contengono;",
@@ -2438,6 +2438,24 @@ SITO = {
  "de": "Was bleibt",
  "pt-BR": "O que fica",
  "ja": "残るもの"},
+
+# 16/12/2026: chi lascia il mare non si porta più via le lettere degli altri
+# (migrazione 20261215233000_chi_lascia_la_spiaggia_...).
+"Letters others wrote to you": {
+ "it": "Le lettere che gli altri ti hanno scritto",
+ "es": "Las cartas que otros te escribieron",
+ "fr": "Les lettres que les autres t'ont écrites",
+ "de": "Briefe, die andere dir geschrieben haben,",
+ "pt-BR": "As cartas que outras pessoas escreveram para você",
+ "ja": "ほかの人があなたに書いた手紙"},
+
+"stay with the people who wrote them, in their correspondence with you, and at the end they read that you have left the beach. Of you, only a random identifier remains there, and it leads to no one. A letter you never answered goes back to the sea, towards someone else.": {
+ "it": "restano a chi le ha scritte, nel suo carteggio con te, e in fondo leggerà che hai lasciato la spiaggia. Di te lì resta solo un identificativo casuale, che non porta più a nessuno. Una lettera a cui non avevi mai risposto torna in mare, verso qualcun altro.",
+ "es": "se quedan con quien las escribió, en su correspondencia contigo, y al final leerá que dejaste la playa. De ti solo queda ahí un identificador aleatorio, que ya no lleva a nadie. Una carta que nunca respondiste vuelve al mar, hacia otra persona.",
+ "fr": "restent à ceux qui les ont écrites, dans leur correspondance avec toi, et à la fin ils liront que tu as quitté la plage. De toi, il n'y reste qu'un identifiant aléatoire, qui ne mène plus à personne. Une lettre à laquelle tu n'avais jamais répondu retourne à la mer, vers quelqu'un d'autre.",
+ "de": "bleiben bei denen, die sie geschrieben haben, in ihrem Briefwechsel mit dir, und am Ende lesen sie, dass du den Strand verlassen hast. Von dir bleibt dort nur eine zufällige Kennung, die zu niemandem mehr führt. Ein Brief, auf den du nie geantwortet hast, geht zurück ins Meer, zu jemand anderem.",
+ "pt-BR": "ficam com quem as escreveu, na correspondência com você, e no fim essa pessoa vai ler que você deixou a praia. De você, ali só fica um identificador aleatório, que não leva a mais ninguém. Uma carta que você nunca respondeu volta para o mar, rumo a outra pessoa.",
+ "ja": "は、書いた人のもとに、あなたとの文通の中に残ります。その最後には、あなたが浜を去ったという知らせが表示されます。そこに残るあなたのものは、もう誰にもつながらないランダムな識別子だけです。あなたが一度も返事をしなかった手紙は、海に戻り、別の誰かのもとへ向かいます。"},
 
 "Reports you made": {
  "it": "Le segnalazioni che hai fatto",
