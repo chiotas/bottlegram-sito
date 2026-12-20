@@ -19,11 +19,9 @@
   var play = "https://play.google.com/store/apps/details?id=com.bulbmode.bottlegram&referrer=" + ref;
   window.STORE = { ios: appStore, android: play };
   if (ios) location.replace(appStore);
-  // Su Android un intent apre l'app di Play anche dai browser dentro Instagram e
-  // Facebook, che con il link web mostrerebbero la versione web dello store.
-  // Se l'app di Play non c'è, Chrome segue il link web.
-  else if (android) location.replace("intent://details?id=com.bulbmode.bottlegram&referrer=" + ref +
-    "#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(play) + ";end");
+  // Il link web, non un intent: Chrome blocca un intent aperto senza un tocco e
+  // lascia la pagina bianca (provato il 20/12 sull'emulatore).
+  else if (android) location.replace(play);
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
