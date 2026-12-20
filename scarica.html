@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<!-- Il redirect va prima di tutto: ogni decimo di secondo perde gente. Il
+     crawler di Meta non esegue JS e riceve la pagina vera (200), come chi
+     arriva da computer. utm_content (il nome dell'inserzione) passa agli store:
+     su iOS in ct, su Android dentro il referrer. -->
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  if (/facebookexternalhit|facebookcatalog|bot|crawler|spider/i.test(ua)) return;
+  var p = new URLSearchParams(location.search);
+  var c = (p.get("utm_content") || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 32);
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/.test(ua);
+  var appStore = "https://apps.apple.com/app/apple-store/id6804406606?pt=129300698&mt=8&ct=" + (c ? "meta-it-" + c : "meta-test-it");
+  var ref = encodeURIComponent("utm_source=meta&utm_medium=paid&utm_campaign=test-it" + (c ? "&utm_content=" + c : ""));
+  var play = "https://play.google.com/store/apps/details?id=com.bulbmode.bottlegram&referrer=" + ref;
+  window.STORE = { ios: appStore, android: play };
+  if (ios) location.replace(appStore);
+  // Su Android un intent apre l'app di Play anche dai browser dentro Instagram e
+  // Facebook, che con il link web mostrerebbero la versione web dello store.
+  // Se l'app di Play non c'è, Chrome segue il link web.
+  else if (android) location.replace("intent://details?id=com.bulbmode.bottlegram&referrer=" + ref +
+    "#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(play) + ";end");
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Scarica Bottlegram</title>
+<meta name="description" content="Bottlegram è un'app di messaggi lenti: scrivi una lettera, la affidi al mare e la marea la porta a un naufrago su una spiaggia vera.">
+<link rel="icon" href="assets/icona.png" sizes="any">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bottlegram.app/scarica">
+<meta property="og:title" content="Bottlegram — un'app di messaggi lenti">
+<meta property="og:description" content="Scrivi una lettera, affidala al mare: la marea la porta a un naufrago su una spiaggia vera, con il suo tempo.">
+<meta property="og:image" content="https://www.bottlegram.app/assets/anteprima.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --carta: #F5EBD1; --carta-bordo: #D9C7A1; --inchiostro: #3D3329; --lieve: #736657; --notte: #18233E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem 1.25rem;
+         background: var(--notte); color: var(--inchiostro);
+         font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif; }
+  main { width: 100%; max-width: 30rem; background: var(--carta); border: 1px solid var(--carta-bordo);
+         border-radius: 14px; padding: 2.25rem 2rem 1.75rem; text-align: center;
+         box-shadow: 0 24px 60px rgb(0 0 0 / 0.35); }
+  .icona { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 6px 18px rgb(0 0 0 / 0.25); }
+  h1 { font-size: 1.7rem; font-weight: 600; margin: 1.1rem 0 0.2rem; }
+  .sotto { font-style: italic; color: var(--lieve); margin: 0 0 1rem; }
+  p { line-height: 1.5; margin: 0 0 1.5rem; }
+  .badge { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; align-items: center; }
+  .badge img { height: 48px; width: auto; display: block; }
+  .qr { margin: 1.75rem auto 0; }
+  .qr img { width: 148px; height: 148px; image-rendering: pixelated; border: 10px solid var(--carta); outline: 1px solid var(--carta-bordo); border-radius: 6px; }
+  .qr figcaption { font-size: 0.9rem; color: var(--lieve); margin-top: 0.5rem; }
+  footer { margin-top: 1.75rem; font-size: 0.85rem; color: var(--lieve); }
+  footer a { color: var(--inchiostro); }
+  @media (hover: none) { .qr { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="icona" src="assets/icona.png" width="88" height="88" alt="">
+  <h1>Bottlegram</h1>
+  <p class="sotto">un'app di messaggi lenti</p>
+  <p>Scrivi una lettera e affidala al mare: la marea la porta, in qualche ora, a un naufrago su una spiaggia vera. È l'attesa il bello.</p>
+  <div class="badge">
+    <a id="app-store" href="https://apps.apple.com/app/apple-store/id6804406606?pt=129300698&amp;ct=meta-test-it&amp;mt=8"><img src="assets/badge/app-store-it.svg" width="144" height="48" alt="Scarica su App Store"></a>
+    <a id="google-play" href="https://play.google.com/store/apps/details?id=com.bulbmode.bottlegram&amp;referrer=utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dtest-it"><img src="assets/badge/google-play-it.png" width="161" height="48" alt="Disponibile su Google Play"></a>
+  </div>
+  <figure class="qr">
+    <img src="assets/qr-scarica.png" width="148" height="148" alt="Codice QR per scaricare Bottlegram sul telefono">
+    <figcaption>Inquadra con il telefono per scaricarla</figcaption>
+  </figure>
+  <footer>
+    <a href="/">bottlegram.app</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Assistenza</a> · <a href="mailto:bottlegram@bulbmode.com">bottlegram@bulbmode.com</a>
+  </footer>
+</main>
+<script>
+  // I badge portano gli stessi parametri del redirect (anche il nome dell'inserzione).
+  if (window.STORE) { document.getElementById("app-store").href = STORE.ios; document.getElementById("google-play").href = STORE.android; }
+</script>
+</body>
+</html>
