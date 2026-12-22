@@ -1550,6 +1550,23 @@ SITO = {
  "pt-BR": "Sua conta, sua praia, suas cartas e as traduções delas",
  "ja": "アカウント、浜、手紙とその翻訳"},
 
+# ── Da dove arriva un'installazione Android (22/12/2026) ─────────────────
+"Where you installed from": {
+ "it": "Da dove hai installato l'app",
+ "es": "Desde dónde instalaste la app",
+ "fr": "D'où tu as installé l'app",
+ "de": "Woher du die App installiert hast",
+ "pt-BR": "De onde você instalou o app",
+ "ja": "どこからインストールしたか"},
+
+": on Android, when you install Bottlegram from Google Play, the store tells the app which of our campaigns and adverts led you there, if any, and the day of the installation. The sea keeps that label with your anonymous account, only to count which campaigns bring castaways who write. No advertising identifier is read, and the label is never shared.": {
+ "it": ": su Android, quando installi Bottlegram da Google Play, lo store dice all'app quale nostra campagna e quale inserzione ti hanno portato lì, se ce n'è una, e il giorno dell'installazione. Il mare tiene quell'etichetta insieme al tuo account anonimo, solo per contare quali campagne portano naufraghi che scrivono. Nessun identificativo pubblicitario viene letto, e l'etichetta non viene mai condivisa.",
+ "es": ": en Android, cuando instalas Bottlegram desde Google Play, la tienda le dice a la app cuál de nuestras campañas y anuncios te llevó hasta allí, si hubo alguno, y el día de la instalación. El mar guarda esa etiqueta con tu cuenta anónima, solo para contar qué campañas traen náufragos que escriben. No se lee ningún identificador publicitario, y la etiqueta nunca se comparte.",
+ "fr": " : sur Android, quand tu installes Bottlegram depuis Google Play, le store dit à l'app laquelle de nos campagnes et de nos publicités t'y a mené, s'il y en a une, et le jour de l'installation. La mer garde cette étiquette avec ton compte anonyme, seulement pour compter quelles campagnes amènent des naufragés qui écrivent. Aucun identifiant publicitaire n'est lu, et l'étiquette n'est jamais partagée.",
+ "de": ": Auf Android sagt Google Play der App bei der Installation, welche unserer Kampagnen und Anzeigen dich dorthin geführt hat, falls überhaupt, und an welchem Tag du installiert hast. Das Meer bewahrt diese Angabe mit deinem anonymen Konto auf, nur um zu zählen, welche Kampagnen Schiffbrüchige bringen, die schreiben. Keine Werbe-ID wird gelesen, und die Angabe wird nie weitergegeben.",
+ "pt-BR": ": no Android, quando você instala o Bottlegram pelo Google Play, a loja diz ao app qual das nossas campanhas e anúncios levou você até lá, se houve algum, e o dia da instalação. O mar guarda essa etiqueta com sua conta anônima, só para contar quais campanhas trazem náufragos que escrevem. Nenhum identificador de publicidade é lido, e a etiqueta nunca é compartilhada.",
+ "ja": "：Android では、Google Play から Bottlegram をインストールすると、どのキャンペーンと広告からたどり着いたのか（あれば）と、インストールした日を、ストアがアプリに伝えます。海はその目印を匿名のアカウントといっしょに保管し、どのキャンペーンが手紙を書く漂流者を連れてくるかを数えるためだけに使います。広告 ID は読み取らず、目印を誰かと共有することもありません。"},
+
 ": until you leave the sea.": {
  "it": ": finché non abbandoni il mare.",
  "es": ": hasta que abandones el mar.",
