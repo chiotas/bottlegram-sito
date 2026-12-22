@@ -18,6 +18,21 @@
   var ref = encodeURIComponent("utm_source=meta&utm_medium=paid&utm_campaign=test-it" + (c ? "&utm_content=" + c : ""));
   var play = "https://play.google.com/store/apps/details?id=com.bulbmode.bottlegram&referrer=" + ref;
   window.STORE = { ios: appStore, android: play };
+  // Il contatore (nostro, su Supabase): niente cookie, IP o identificativi.
+  // text/plain e la chiave nella query fanno una richiesta senza preflight;
+  // keepalive la fa arrivare anche a pagina lasciata, e non si aspetta.
+  var sistema = ios ? "ios" : (android ? "android" : "altro");
+  var campagna = (p.get("utm_campaign") || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 32);
+  window.CONTA = function (esito) {
+    try {
+      fetch("https://jbrvtounilkxjzucjkhk.supabase.co/rest/v1/rpc/conta_scarica?apikey=sb_publishable_wwOFAbbrlo2YiTTQV635JA_l5AJA7nC", {
+        method: "POST", mode: "no-cors", keepalive: true,
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({ esito: esito, sistema: sistema, creativita: c, campagna: campagna })
+      }).catch(function () {});
+    } catch (e) {}
+  };
+  CONTA(ios || android ? "redirect" : "pagina");
   if (ios) location.replace(appStore);
   // Il link web, non un intent: Chrome blocca un intent aperto senza un tocco e
   // lascia la pagina bianca (provato il 20/12 sull'emulatore).
@@ -81,6 +96,8 @@
 <script>
   // I badge portano gli stessi parametri del redirect (anche il nome dell'inserzione).
   if (window.STORE) { document.getElementById("app-store").href = STORE.ios; document.getElementById("google-play").href = STORE.android; }
+  // Il clic su un badge (chi è rimasto sulla pagina), contato a parte.
+  if (window.CONTA) document.querySelector(".badge").addEventListener("click", function (e) { if (e.target.closest("a")) CONTA("badge"); });
 </script>
 </body>
 </html>
