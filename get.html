@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- La gemella inglese di scarica.html, per i link nostri fuori dalle inserzioni
+     (la storia di Instagram): stesso redirect, ma agli store dice «instagram»,
+     così i download non finiscono fra quelli del test Meta. Non conta le visite:
+     la privacy dichiara quel contatore solo per /scarica. -->
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  if (/facebookexternalhit|facebookcatalog|bot|crawler|spider/i.test(ua)) return;
+  if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1))
+    location.replace("https://apps.apple.com/app/apple-store/id6804406606?pt=129300698&mt=8&ct=instagram");
+  // Il link web, non un intent: vedi scarica.html.
+  else if (/Android/.test(ua))
+    location.replace("https://play.google.com/store/apps/details?id=com.bulbmode.bottlegram&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_content%3Dinstagram");
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get Bottlegram</title>
+<meta name="description" content="Bottlegram is a slow messaging app: you write a letter, hand it to the sea, and the current carries it to a castaway on a real beach.">
+<link rel="icon" href="assets/icona.png" sizes="any">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.bottlegram.app/get">
+<meta property="og:title" content="Bottlegram — a slow messaging app">
+<meta property="og:description" content="Write a letter, hand it to the sea: the current carries it to a castaway on a real beach, in its own time.">
+<meta property="og:image" content="https://www.bottlegram.app/assets/anteprima.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --carta: #F5EBD1; --carta-bordo: #D9C7A1; --inchiostro: #3D3329; --lieve: #736657; --notte: #18233E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem 1.25rem;
+         background: var(--notte); color: var(--inchiostro);
+         font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif; }
+  main { width: 100%; max-width: 30rem; background: var(--carta); border: 1px solid var(--carta-bordo);
+         border-radius: 14px; padding: 2.25rem 2rem 1.75rem; text-align: center;
+         box-shadow: 0 24px 60px rgb(0 0 0 / 0.35); }
+  .icona { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 6px 18px rgb(0 0 0 / 0.25); }
+  h1 { font-size: 1.7rem; font-weight: 600; margin: 1.1rem 0 0.2rem; }
+  .sotto { font-style: italic; color: var(--lieve); margin: 0 0 1rem; }
+  p { line-height: 1.5; margin: 0 0 1.5rem; }
+  .badge { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; align-items: center; }
+  .badge img { height: 48px; width: auto; display: block; }
+  footer { margin-top: 1.75rem; font-size: 0.85rem; color: var(--lieve); }
+  footer a { color: var(--inchiostro); }
+</style>
+</head>
+<body>
+<main>
+  <img class="icona" src="assets/icona.png" width="88" height="88" alt="">
+  <h1>Bottlegram</h1>
+  <p class="sotto">a slow messaging app</p>
+  <p>Write a letter and hand it to the sea: in a few hours the current carries it to a castaway on a real beach. The waiting is the good part.</p>
+  <div class="badge">
+    <a href="https://apps.apple.com/app/apple-store/id6804406606?pt=129300698&amp;ct=instagram&amp;mt=8"><img src="assets/badge/app-store-en.svg" width="144" height="48" alt="Download on the App Store"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.bulbmode.bottlegram&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_content%3Dinstagram"><img src="assets/badge/google-play-en.png" width="161" height="48" alt="Get it on Google Play"></a>
+  </div>
+  <footer>
+    <a href="/">bottlegram.app</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="mailto:bottlegram@bulbmode.com">bottlegram@bulbmode.com</a>
+  </footer>
+</main>
+</body>
+</html>
