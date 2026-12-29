@@ -1223,13 +1223,13 @@ SITO = {
  "ja": "2026年11月6日施行 · Bottlegram の提供者：Bulb Mode SRL Semplificata、Via Ancona 15, 60035 Jesi (AN), イタリア · VAT IT02730980428"},
 
 # La privacy cambia data col testo (22/12/2026); child-safety resta al 6 novembre.
-"In effect since 22 December 2026 · Bottlegram is published by Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italy · VAT IT02730980428": {
- "it": "In vigore dal 22 dicembre 2026 · Bottlegram è pubblicata da Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italia · P. IVA IT02730980428",
- "es": "En vigor desde el 22 de diciembre de 2026 · Bottlegram está publicada por Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italia · IVA IT02730980428",
- "fr": "En vigueur depuis le 22 décembre 2026 · Bottlegram est publiée par Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italie · TVA IT02730980428",
- "de": "Gültig seit dem 22. Dezember 2026 · Bottlegram wird herausgegeben von Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italien · USt-IdNr. IT02730980428",
- "pt-BR": "Em vigor desde 22 de dezembro de 2026 · O Bottlegram é publicado por Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Itália · IVA IT02730980428",
- "ja": "2026年12月22日施行 · Bottlegram の提供者：Bulb Mode SRL Semplificata、Via Ancona 15, 60035 Jesi (AN), イタリア · VAT IT02730980428"},
+"In effect since 29 December 2026 · Bottlegram is published by Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italy · VAT IT02730980428": {
+ "it": "In vigore dal 29 dicembre 2026 · Bottlegram è pubblicata da Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italia · P. IVA IT02730980428",
+ "es": "En vigor desde el 29 de diciembre de 2026 · Bottlegram está publicada por Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italia · IVA IT02730980428",
+ "fr": "En vigueur depuis le 29 décembre 2026 · Bottlegram est publiée par Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italie · TVA IT02730980428",
+ "de": "Gültig seit dem 29. Dezember 2026 · Bottlegram wird herausgegeben von Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Italien · USt-IdNr. IT02730980428",
+ "pt-BR": "Em vigor desde 29 de dezembro de 2026 · O Bottlegram é publicado por Bulb Mode SRL Semplificata, Via Ancona 15, 60035 Jesi (AN), Itália · IVA IT02730980428",
+ "ja": "2026年12月29日施行 · Bottlegram の提供者：Bulb Mode SRL Semplificata、Via Ancona 15, 60035 Jesi (AN), イタリア · VAT IT02730980428"},
 
 "This page does not know who you are. Neither does the sea. What follows is the whole of it, written to be read.": {
  "it": "Questa pagina non sa chi sei. E nemmeno il mare. Quello che segue è tutto, scritto per essere letto.",
@@ -1415,6 +1415,14 @@ SITO = {
  "pt-BR": "Seu selo de lacre e seu navio são outra coisa, e vale dizer com clareza: o emblema, a cor e o navio que você escolhe no Empório ficam com o mar e viajam nas cartas que você envia, porque servem justamente para que outros náufragos reconheçam você de uma carta para outra. Quem lê uma carta sua os vê. Eles não dizem nada sobre quem você é, são desenhos, mas não são privados.",
  "ja": "あなたの封蝋と船は別です。はっきり書いておきます。商館で選んだ紋章、色、船は海が保存し、あなたが送る手紙と一緒に旅します。ほかの漂流者が、手紙から手紙へとあなたを見分けられるようにするためのものだからです。あなたの手紙を読む人は、それを目にします。絵なので、あなたが誰かは何も語りませんが、非公開ではありません。"},
 
+"When a bottle reaches your beach, the sea can tell your phone. If you have allowed notifications, it keeps your phone's notification code with your anonymous account, and which letters it has already announced. The notice travels through Apple or Google and never contains the letter or who wrote it. If you turn notifications off and open the app once, or if you leave the sea, the code is deleted.": {
+ "it": "Quando una bottiglia arriva sulla tua spiaggia, il mare può avvisare il telefono. Se hai dato il permesso alle notifiche, conserva il codice di notifica del telefono insieme al tuo account anonimo, e quali lettere ha già annunciato. L'avviso passa da Apple o da Google e non contiene mai la lettera né chi l'ha scritta. Se spegni le notifiche e apri l'app una volta, o se lasci il mare, il codice si cancella.",
+ "es": "Cuando una botella llega a tu playa, el mar puede avisar a tu teléfono. Si has dado permiso a las notificaciones, guarda el código de notificación del teléfono junto a tu cuenta anónima, y qué cartas ya ha anunciado. El aviso pasa por Apple o por Google y nunca contiene la carta ni quién la ha escrito. Si desactivas las notificaciones y abres la app una vez, o si dejas el mar, el código se borra.",
+ "fr": "Quand une bouteille arrive sur ta plage, la mer peut prévenir ton téléphone. Si tu as autorisé les notifications, elle garde le code de notification du téléphone avec ton compte anonyme, et les lettres qu'elle a déjà annoncées. L'avis passe par Apple ou par Google et ne contient jamais la lettre ni qui l'a écrite. Si tu désactives les notifications et ouvres l'app une fois, ou si tu quittes la mer, le code est effacé.",
+ "de": "Wenn eine Flasche an deinem Strand ankommt, kann das Meer deinem Telefon Bescheid geben. Wenn du Mitteilungen erlaubt hast, behält es den Mitteilungscode deines Telefons zusammen mit deinem anonymen Konto, und welche Briefe es schon angekündigt hat. Die Mitteilung läuft über Apple oder Google und enthält nie den Brief oder wer ihn geschrieben hat. Wenn du Mitteilungen ausschaltest und die App einmal öffnest, oder wenn du das Meer verlässt, wird der Code gelöscht.",
+ "pt-BR": "Quando uma garrafa chega à sua praia, o mar pode avisar o seu telefone. Se você permitiu as notificações, ele guarda o código de notificação do telefone junto com sua conta anônima, e quais cartas já anunciou. O aviso passa pela Apple ou pelo Google e nunca contém a carta nem quem a escreveu. Se você desativar as notificações e abrir o app uma vez, ou se deixar o mar, o código é apagado.",
+ "ja": "瓶があなたの浜に流れ着くと、海は電話に知らせることができます。通知を許可している場合、海は電話の通知コードを匿名アカウントとともに保存し、どの手紙をもう知らせたかも覚えておきます。お知らせは Apple か Google を通って届き、手紙の内容や書いた人が含まれることはありません。通知をオフにしてアプリを一度開くか、海を去ると、コードは消えます。"},
+
 "What the sea never asks": {
  "it": "Cosa il mare non chiede mai",
  "es": "Lo que el mar nunca pregunta",
@@ -1423,13 +1431,13 @@ SITO = {
  "pt-BR": "O que o mar nunca pergunta",
  "ja": "海が決して尋ねないこと"},
 
-"Your location is never read. The app asks your date of birth once, before it lets you in, keeps only the answer on your phone and forgets the date. Notifications are scheduled locally on your device by the app itself; there is no push server watching you.": {
- "it": "La tua posizione non viene mai letta. L'app ti chiede la data di nascita una volta sola, prima di farti entrare, tiene sul telefono solo la risposta e dimentica la data. Le notifiche le programma l'app stessa sul tuo telefono; non c'è un server di notifiche che ti osserva.",
- "es": "Tu ubicación nunca se lee. La app te pide la fecha de nacimiento una sola vez, antes de dejarte entrar, guarda en el teléfono solo la respuesta y olvida la fecha. Las notificaciones las programa la propia app en tu teléfono; no hay un servidor de notificaciones vigilándote.",
- "fr": "Ta position n'est jamais lue. L'app te demande ta date de naissance une seule fois, avant de te laisser entrer, garde sur ton téléphone la réponse seulement et oublie la date. Les notifications sont programmées par l'app elle-même sur ton téléphone ; aucun serveur de notifications ne te surveille.",
- "de": "Dein Standort wird nie gelesen. Die App fragt einmal nach deinem Geburtsdatum, bevor sie dich hineinlässt, behält auf deinem Telefon nur die Antwort und vergisst das Datum. Mitteilungen plant die App selbst auf deinem Gerät; es gibt keinen Push-Server, der dich beobachtet.",
- "pt-BR": "Sua localização nunca é lida. O app pede sua data de nascimento uma única vez, antes de deixar você entrar, guarda no telefone só a resposta e esquece a data. As notificações são programadas pelo próprio app no seu telefone; não há um servidor de notificações observando você.",
- "ja": "位置情報を読むことはありません。アプリは中に入る前に一度だけ生年月日を尋ね、答えだけを電話に残して、日付は忘れます。通知はアプリ自身があなたの端末の中で予定するもので、あなたを見張るプッシュサーバーはありません。"},
+"Your location is never read. The app asks your date of birth once, before it lets you in, keeps only the answer on your phone and forgets the date.": {
+ "it": "La tua posizione non viene mai letta. L'app ti chiede la data di nascita una volta sola, prima di farti entrare, tiene sul telefono solo la risposta e dimentica la data.",
+ "es": "Tu ubicación nunca se lee. La app te pide la fecha de nacimiento una sola vez, antes de dejarte entrar, guarda en el teléfono solo la respuesta y olvida la fecha.",
+ "fr": "Ta position n'est jamais lue. L'app te demande ta date de naissance une seule fois, avant de te laisser entrer, garde sur ton téléphone la réponse seulement et oublie la date.",
+ "de": "Dein Standort wird nie gelesen. Die App fragt einmal nach deinem Geburtsdatum, bevor sie dich hineinlässt, behält auf deinem Telefon nur die Antwort und vergisst das Datum.",
+ "pt-BR": "Sua localização nunca é lida. O app pede sua data de nascimento uma única vez, antes de deixar você entrar, guarda no telefone só a resposta e esquece a data.",
+ "ja": "位置情報を読むことはありません。アプリは中に入る前に一度だけ生年月日を尋ね、答えだけを電話に残して、日付は忘れます。"},
 
 "Who else touches a letter": {
  "it": "Chi altro tocca una lettera",
